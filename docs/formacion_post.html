@@ -2,17 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.27">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>formacion_post – Comunidad R Hispano</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -36,15 +42,15 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-efd6ff7163e34c65f10ccb003a1f55f5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-d625d5b42156ee9444ab1b217d0d823a.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-cb8c16b76e143924db26c0368c9e5b24.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-5a3096b32b099c19f63f10f22501b130.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -94,12 +100,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-2RYJ8GNJXR"></script>
 
@@ -130,7 +130,7 @@ cookieconsent.run({
   
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -162,19 +162,19 @@ window.Quarto = {
 <link rel="alternate" type="application/rss+xml" title="Comunidad R Hispano" href="formacion_post.xml" data-external="1"><meta property="og:title" content="Comunidad R Hispano">
 <meta property="og:image" content="https://rhisp.github.io/Rhisp_web/formacion_post/2026/imagenes_post_22.jpg">
 <meta property="og:site_name" content="Comunidad R Hispano">
+<meta property="og:image:height" content="530">
+<meta property="og:image:width" content="1000">
 <meta name="twitter:title" content="Comunidad R Hispano">
 <meta name="twitter:image" content="https://rhisp.github.io/Rhisp_web/images/logo_twitter.png">
 <meta name="twitter:creator" content="@R_Hisp">
-<meta name="twitter:image-height" content="240">
-<meta name="twitter:image-width" content="240">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
@@ -185,8 +185,7 @@ window.Quarto = {
     <span class="navbar-title">Comunidad R Hispano</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -233,6 +232,7 @@ window.Quarto = {
     <a href="https://github.com/rhisp" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-github"></i></a>
     <a href="https://twitter.com/R_Hisp" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-twitter"></i></a>
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -244,7 +244,7 @@ window.Quarto = {
         
     <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(12)</span></div><div class="category" data-category="MjAyMw==">2023 <span class="quarto-category-count">(2)</span></div><div class="category" data-category="MjAyNA==">2024 <span class="quarto-category-count">(4)</span></div><div class="category" data-category="MjAyNQ==">2025 <span class="quarto-category-count">(4)</span></div><div class="category" data-category="MjAyNg==">2026 <span class="quarto-category-count">(2)</span></div><div class="category" data-category="Rm9ybWFjaSVDMyVCM24=">Formación <span class="quarto-category-count">(12)</span></div></div></div>
 <!-- main -->
-<main class="content quarto-banner-title-block column-page-left" id="quarto-document-content">
+<main class="content quarto-banner-title-block column-page-left" id="quarto-document-content" tabindex="-1">
 
 
 
@@ -277,15 +277,15 @@ window.Quarto = {
     </div>
 </div>
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="MjAyNiUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1773097200000" data-listing-file-modified-sort="1773157535977" data-listing-date-modified-sort="1773157535000" data-listing-reading-time-sort="2" data-listing-word-count-sort="295">
-<div class="thumbnail"><a href="./formacion_post/2026/curso_estadistica_aplicada_con_R.html" class="no-external">
+<div class="quarto-post image-right" data-index="0" data-categories="MjAyNiUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1773100800000" data-listing-file-modified-sort="1795767877021" data-listing-date-modified-sort="1795767877000" data-listing-reading-time-sort="2" data-listing-word-count-sort="295">
+<div class="thumbnail"><a href="./formacion_post/2026/curso_estadistica_aplicada_con_R.html" class="no-external-icon">
 
 <img loading="lazy" src="./formacion_post/2026/imagenes_post_22.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./formacion_post/2026/curso_estadistica_aplicada_con_R.html" class="no-external">Cursos estadística aplicada con R. UAM (7ª Edición)</a>
+<a href="./formacion_post/2026/curso_estadistica_aplicada_con_R.html" class="no-external-icon">Cursos estadística aplicada con R. UAM (7ª Edición)</a>
 </h3>
 <div class="listing-categories">
 
@@ -294,12 +294,14 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('Rm9ybWFjaSVDMyVCM24='); return false;">Formación</div>
 
 </div>
-<div class="delink listing-description"><a href="./formacion_post/2026/curso_estadistica_aplicada_con_R.html" class="no-external">
+<div class="listing-description">
+<a href="./formacion_post/2026/curso_estadistica_aplicada_con_R.html" class="no-external-icon">
 <strong>¡¡ Nuevo curso de estadística con R!!</strong>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./formacion_post/2026/curso_estadistica_aplicada_con_R.html" class="no-external">
+<a href="./formacion_post/2026/curso_estadistica_aplicada_con_R.html" class="no-external-icon">
 <div class="listing-date">
 Mar 10, 2026
 </div>
@@ -307,15 +309,15 @@ Mar 10, 2026
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="MjAyNiUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1769468400000" data-listing-file-modified-sort="1773156403271" data-listing-date-modified-sort="1773156403000" data-listing-reading-time-sort="1" data-listing-word-count-sort="156">
-<div class="thumbnail"><a href="./formacion_post/2026/formacion_R_2026.html" class="no-external">
+<div class="quarto-post image-right" data-index="1" data-categories="MjAyNiUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1769472000000" data-listing-file-modified-sort="1795767877021" data-listing-date-modified-sort="1795767877000" data-listing-reading-time-sort="1" data-listing-word-count-sort="156">
+<div class="thumbnail"><a href="./formacion_post/2026/formacion_R_2026.html" class="no-external-icon">
 
 <img loading="lazy" src="./formacion_post/2026/imagenes_post_22.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./formacion_post/2026/formacion_R_2026.html" class="no-external">Cursos para aprender R</a>
+<a href="./formacion_post/2026/formacion_R_2026.html" class="no-external-icon">Cursos para aprender R</a>
 </h3>
 <div class="listing-categories">
 
@@ -324,12 +326,14 @@ Mar 10, 2026
 <div class="listing-category" onclick="window.quartoListingCategory('Rm9ybWFjaSVDMyVCM24='); return false;">Formación</div>
 
 </div>
-<div class="delink listing-description"><a href="./formacion_post/2026/formacion_R_2026.html" class="no-external">
+<div class="listing-description">
+<a href="./formacion_post/2026/formacion_R_2026.html" class="no-external-icon">
 En la última reunión del grupo R-madRid (¡celebramos nuestra reunión número 100!) hubo una pregunta de un/a asistente sobre recursos para aprender R.
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./formacion_post/2026/formacion_R_2026.html" class="no-external">
+<a href="./formacion_post/2026/formacion_R_2026.html" class="no-external-icon">
 <div class="listing-date">
 Jan 27, 2026
 </div>
@@ -337,15 +341,15 @@ Jan 27, 2026
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="2" data-categories="MjAyNSUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1752703200000" data-listing-file-modified-sort="1773156403270" data-listing-date-modified-sort="1773156403000" data-listing-reading-time-sort="1" data-listing-word-count-sort="152">
-<div class="thumbnail"><a href="./formacion_post/2025/master_uclm.html" class="no-external">
+<div class="quarto-post image-right" data-index="2" data-categories="MjAyNSUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1752706800000" data-listing-file-modified-sort="1795767877021" data-listing-date-modified-sort="1795767877000" data-listing-reading-time-sort="1" data-listing-word-count-sort="152">
+<div class="thumbnail"><a href="./formacion_post/2025/master_uclm.html" class="no-external-icon">
 
 <img loading="lazy" src="./formacion_post/2025/master_uclm.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./formacion_post/2025/master_uclm.html" class="no-external">Máster en Data Science &amp; Business Analytics (con R software)</a>
+<a href="./formacion_post/2025/master_uclm.html" class="no-external-icon">Máster en Data Science &amp; Business Analytics (con R software)</a>
 </h3>
 <div class="listing-categories">
 
@@ -354,12 +358,14 @@ Jan 27, 2026
 <div class="listing-category" onclick="window.quartoListingCategory('Rm9ybWFjaSVDMyVCM24='); return false;">Formación</div>
 
 </div>
-<div class="delink listing-description"><a href="./formacion_post/2025/master_uclm.html" class="no-external">
+<div class="listing-description">
+<a href="./formacion_post/2025/master_uclm.html" class="no-external-icon">
 La Universidad de Castilla-La Mancha: https://blog.uclm.es/tp-mbsba/, vuelve a impartir el Máster en Data Science &amp; Business Analytics (con R software).
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./formacion_post/2025/master_uclm.html" class="no-external">
+<a href="./formacion_post/2025/master_uclm.html" class="no-external-icon">
 <div class="listing-date">
 Jul 17, 2025
 </div>
@@ -367,15 +373,15 @@ Jul 17, 2025
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="3" data-categories="MjAyNSUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1747260000000" data-listing-file-modified-sort="1773156403270" data-listing-date-modified-sort="1773156403000" data-listing-reading-time-sort="1" data-listing-word-count-sort="137">
-<div class="thumbnail"><a href="./formacion_post/2025/Microcredencial_R_USAL_2025-05-15.html" class="no-external">
+<div class="quarto-post image-right" data-index="3" data-categories="MjAyNSUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1747263600000" data-listing-file-modified-sort="1795767877021" data-listing-date-modified-sort="1795767877000" data-listing-reading-time-sort="1" data-listing-word-count-sort="137">
+<div class="thumbnail"><a href="./formacion_post/2025/Microcredencial_R_USAL_2025-05-15.html" class="no-external-icon">
 
 <img loading="lazy" src="./images/formacion.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./formacion_post/2025/Microcredencial_R_USAL_2025-05-15.html" class="no-external">Microcredencial Universitaria en Programación en R USAL</a>
+<a href="./formacion_post/2025/Microcredencial_R_USAL_2025-05-15.html" class="no-external-icon">Microcredencial Universitaria en Programación en R USAL</a>
 </h3>
 <div class="listing-categories">
 
@@ -384,12 +390,14 @@ Jul 17, 2025
 <div class="listing-category" onclick="window.quartoListingCategory('Rm9ybWFjaSVDMyVCM24='); return false;">Formación</div>
 
 </div>
-<div class="delink listing-description"><a href="./formacion_post/2025/Microcredencial_R_USAL_2025-05-15.html" class="no-external">
+<div class="listing-description">
+<a href="./formacion_post/2025/Microcredencial_R_USAL_2025-05-15.html" class="no-external-icon">
 La Universidad de Salamanca organiza un curso online de programación y análisis de datos con R. El objetivo de este curso es que el alumnado aprenda a utilizar R para…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./formacion_post/2025/Microcredencial_R_USAL_2025-05-15.html" class="no-external">
+<a href="./formacion_post/2025/Microcredencial_R_USAL_2025-05-15.html" class="no-external-icon">
 <div class="listing-date">
 May 15, 2025
 </div>
@@ -397,15 +405,15 @@ May 15, 2025
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="4" data-categories="MjAyNSUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1740697200000" data-listing-file-modified-sort="1773156403270" data-listing-date-modified-sort="1773156403000" data-listing-reading-time-sort="1" data-listing-word-count-sort="44">
-<div class="thumbnail"><a href="./formacion_post/2025/Geospatialworld_2025-02-28.html" class="no-external">
+<div class="quarto-post image-right" data-index="4" data-categories="MjAyNSUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1740700800000" data-listing-file-modified-sort="1795767877021" data-listing-date-modified-sort="1795767877000" data-listing-reading-time-sort="1" data-listing-word-count-sort="44">
+<div class="thumbnail"><a href="./formacion_post/2025/Geospatialworld_2025-02-28.html" class="no-external-icon">
 
 <img loading="lazy" src="./images/formacion.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./formacion_post/2025/Geospatialworld_2025-02-28.html" class="no-external">Geospatialworld este año es en Madrid</a>
+<a href="./formacion_post/2025/Geospatialworld_2025-02-28.html" class="no-external-icon">Geospatialworld este año es en Madrid</a>
 </h3>
 <div class="listing-categories">
 
@@ -414,12 +422,14 @@ May 15, 2025
 <div class="listing-category" onclick="window.quartoListingCategory('Rm9ybWFjaSVDMyVCM24='); return false;">Formación</div>
 
 </div>
-<div class="delink listing-description"><a href="./formacion_post/2025/Geospatialworld_2025-02-28.html" class="no-external">
+<div class="listing-description">
+<a href="./formacion_post/2025/Geospatialworld_2025-02-28.html" class="no-external-icon">
 Para los que os dedicáis al mundo de visualización o análisis geográfico, resulta interesante que este congreso tan especializado se desarrolle este año (22-25 de abril) en…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./formacion_post/2025/Geospatialworld_2025-02-28.html" class="no-external">
+<a href="./formacion_post/2025/Geospatialworld_2025-02-28.html" class="no-external-icon">
 <div class="listing-date">
 Feb 28, 2025
 </div>
@@ -427,15 +437,15 @@ Feb 28, 2025
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="5" data-categories="MjAyNSUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1740610800000" data-listing-file-modified-sort="1773156403269" data-listing-date-modified-sort="1773156403000" data-listing-reading-time-sort="1" data-listing-word-count-sort="109">
-<div class="thumbnail"><a href="./formacion_post/2025/Concurso_viz_Asturias_2025-02-27.html" class="no-external">
+<div class="quarto-post image-right" data-index="5" data-categories="MjAyNSUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1740614400000" data-listing-file-modified-sort="1795767877021" data-listing-date-modified-sort="1795767877000" data-listing-reading-time-sort="1" data-listing-word-count-sort="109">
+<div class="thumbnail"><a href="./formacion_post/2025/Concurso_viz_Asturias_2025-02-27.html" class="no-external-icon">
 
 <img loading="lazy" src="./images/formacion.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./formacion_post/2025/Concurso_viz_Asturias_2025-02-27.html" class="no-external">Concurso Visualización R Asturias</a>
+<a href="./formacion_post/2025/Concurso_viz_Asturias_2025-02-27.html" class="no-external-icon">Concurso Visualización R Asturias</a>
 </h3>
 <div class="listing-categories">
 
@@ -444,12 +454,14 @@ Feb 28, 2025
 <div class="listing-category" onclick="window.quartoListingCategory('Rm9ybWFjaSVDMyVCM24='); return false;">Formación</div>
 
 </div>
-<div class="delink listing-description"><a href="./formacion_post/2025/Concurso_viz_Asturias_2025-02-27.html" class="no-external">
+<div class="listing-description">
+<a href="./formacion_post/2025/Concurso_viz_Asturias_2025-02-27.html" class="no-external-icon">
 El grupo local R de Asturias (https://twitter.com/grupoRasturias) ha lanzado un reto de visualización con R, en realidad un concurso, ¡la 4ª edición!. Extraído de su web:
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./formacion_post/2025/Concurso_viz_Asturias_2025-02-27.html" class="no-external">
+<a href="./formacion_post/2025/Concurso_viz_Asturias_2025-02-27.html" class="no-external-icon">
 <div class="listing-date">
 Feb 27, 2025
 </div>
@@ -457,15 +469,15 @@ Feb 27, 2025
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="6" data-categories="MjAyNCUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1734562800000" data-listing-file-modified-sort="1773156403269" data-listing-date-modified-sort="1773156403000" data-listing-reading-time-sort="2" data-listing-word-count-sort="293">
-<div class="thumbnail"><a href="./formacion_post/2024/UAM_Estadistica_Aplicada_con_R.html" class="no-external">
+<div class="quarto-post image-right" data-index="6" data-categories="MjAyNCUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1734566400000" data-listing-file-modified-sort="1795767877020" data-listing-date-modified-sort="1795767877000" data-listing-reading-time-sort="2" data-listing-word-count-sort="293">
+<div class="thumbnail"><a href="./formacion_post/2024/UAM_Estadistica_Aplicada_con_R.html" class="no-external-icon">
 
 <img loading="lazy" src="./images/formacion.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./formacion_post/2024/UAM_Estadistica_Aplicada_con_R.html" class="no-external">Estadística Aplicada con R</a>
+<a href="./formacion_post/2024/UAM_Estadistica_Aplicada_con_R.html" class="no-external-icon">Estadística Aplicada con R</a>
 </h3>
 <div class="listing-categories">
 
@@ -474,12 +486,14 @@ Feb 27, 2025
 <div class="listing-category" onclick="window.quartoListingCategory('Rm9ybWFjaSVDMyVCM24='); return false;">Formación</div>
 
 </div>
-<div class="delink listing-description"><a href="./formacion_post/2024/UAM_Estadistica_Aplicada_con_R.html" class="no-external">
+<div class="listing-description">
+<a href="./formacion_post/2024/UAM_Estadistica_Aplicada_con_R.html" class="no-external-icon">
 Jesús Herranz, ilustre eRReRo, nos envía la siguiente convocatoria de cursos:
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./formacion_post/2024/UAM_Estadistica_Aplicada_con_R.html" class="no-external">
+<a href="./formacion_post/2024/UAM_Estadistica_Aplicada_con_R.html" class="no-external-icon">
 <div class="listing-date">
 Dec 19, 2024
 </div>
@@ -487,15 +501,15 @@ Dec 19, 2024
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="7" data-categories="MjAyNCUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1732834800000" data-listing-file-modified-sort="1773156403269" data-listing-date-modified-sort="1773156403000" data-listing-reading-time-sort="1" data-listing-word-count-sort="93">
-<div class="thumbnail"><a href="./formacion_post/2024/Master_UNED_2024-11-29.html" class="no-external">
+<div class="quarto-post image-right" data-index="7" data-categories="MjAyNCUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1732838400000" data-listing-file-modified-sort="1795767877020" data-listing-date-modified-sort="1795767877000" data-listing-reading-time-sort="1" data-listing-word-count-sort="93">
+<div class="thumbnail"><a href="./formacion_post/2024/Master_UNED_2024-11-29.html" class="no-external-icon">
 
 <img loading="lazy" src="./images/formacion.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./formacion_post/2024/Master_UNED_2024-11-29.html" class="no-external">Master BigData y Data Science UNED</a>
+<a href="./formacion_post/2024/Master_UNED_2024-11-29.html" class="no-external-icon">Master BigData y Data Science UNED</a>
 </h3>
 <div class="listing-categories">
 
@@ -504,12 +518,14 @@ Dec 19, 2024
 <div class="listing-category" onclick="window.quartoListingCategory('Rm9ybWFjaSVDMyVCM24='); return false;">Formación</div>
 
 </div>
-<div class="delink listing-description"><a href="./formacion_post/2024/Master_UNED_2024-11-29.html" class="no-external">
+<div class="listing-description">
+<a href="./formacion_post/2024/Master_UNED_2024-11-29.html" class="no-external-icon">
 La Facultad de Economía de UNED, patrocinador desde hace muchos años del grupo R-madRid, ha lanzado la octava edición (2025) del “Máster en BigData y Data Science aplicado a…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./formacion_post/2024/Master_UNED_2024-11-29.html" class="no-external">
+<a href="./formacion_post/2024/Master_UNED_2024-11-29.html" class="no-external-icon">
 <div class="listing-date">
 Nov 29, 2024
 </div>
@@ -517,15 +533,15 @@ Nov 29, 2024
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="8" data-categories="MjAyNCUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1732662000000" data-listing-file-modified-sort="1773156403269" data-listing-date-modified-sort="1773156403000" data-listing-reading-time-sort="1" data-listing-word-count-sort="35">
-<div class="thumbnail"><a href="./formacion_post/2024/grupo_R_Malaga_2024-11-27.html" class="no-external">
+<div class="quarto-post image-right" data-index="8" data-categories="MjAyNCUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1732665600000" data-listing-file-modified-sort="1795767877020" data-listing-date-modified-sort="1795767877000" data-listing-reading-time-sort="1" data-listing-word-count-sort="35">
+<div class="thumbnail"><a href="./formacion_post/2024/grupo_R_Malaga_2024-11-27.html" class="no-external-icon">
 
 <img loading="lazy" src="./images/formacion.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./formacion_post/2024/grupo_R_Malaga_2024-11-27.html" class="no-external">Grupo R Málaga retoma sus actividades!</a>
+<a href="./formacion_post/2024/grupo_R_Malaga_2024-11-27.html" class="no-external-icon">Grupo R Málaga retoma sus actividades!</a>
 </h3>
 <div class="listing-categories">
 
@@ -534,12 +550,14 @@ Nov 29, 2024
 <div class="listing-category" onclick="window.quartoListingCategory('Rm9ybWFjaSVDMyVCM24='); return false;">Formación</div>
 
 </div>
-<div class="delink listing-description"><a href="./formacion_post/2024/grupo_R_Malaga_2024-11-27.html" class="no-external">
+<div class="listing-description">
+<a href="./formacion_post/2024/grupo_R_Malaga_2024-11-27.html" class="no-external-icon">
 El grupo R de Málaga retoma su actividad de charlas, talleres, conferencias, etc. en diciembre.
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./formacion_post/2024/grupo_R_Malaga_2024-11-27.html" class="no-external">
+<a href="./formacion_post/2024/grupo_R_Malaga_2024-11-27.html" class="no-external-icon">
 <div class="listing-date">
 Nov 27, 2024
 </div>
@@ -547,15 +565,15 @@ Nov 27, 2024
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="9" data-categories="MjAyNCUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1719352800000" data-listing-file-modified-sort="1773156403269" data-listing-date-modified-sort="1773156403000" data-listing-reading-time-sort="1" data-listing-word-count-sort="157">
-<div class="thumbnail"><a href="./formacion_post/2024/2024-06-26.html" class="no-external">
+<div class="quarto-post image-right" data-index="9" data-categories="MjAyNCUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1719356400000" data-listing-file-modified-sort="1795767877020" data-listing-date-modified-sort="1795767877000" data-listing-reading-time-sort="1" data-listing-word-count-sort="157">
+<div class="thumbnail"><a href="./formacion_post/2024/2024-06-26.html" class="no-external-icon">
 
 <img loading="lazy" src="./images/formacion.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./formacion_post/2024/2024-06-26.html" class="no-external">Máster en Data Science &amp; Business Analytics (con R software) de la UCLM.</a>
+<a href="./formacion_post/2024/2024-06-26.html" class="no-external-icon">Máster en Data Science &amp; Business Analytics (con R software) de la UCLM.</a>
 </h3>
 <div class="listing-categories">
 
@@ -564,12 +582,14 @@ Nov 27, 2024
 <div class="listing-category" onclick="window.quartoListingCategory('Rm9ybWFjaSVDMyVCM24='); return false;">Formación</div>
 
 </div>
-<div class="delink listing-description"><a href="./formacion_post/2024/2024-06-26.html" class="no-external">
+<div class="listing-description">
+<a href="./formacion_post/2024/2024-06-26.html" class="no-external-icon">
 Abierto el plazo de inscripción y matrícula del máster en Máster en Data Science &amp; Business Analytics (con R software) de la UCLM. Web: https://blog.uclm.es/tp-mbsba/ Socios…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./formacion_post/2024/2024-06-26.html" class="no-external">
+<a href="./formacion_post/2024/2024-06-26.html" class="no-external-icon">
 <div class="listing-date">
 Jun 26, 2024
 </div>
@@ -577,15 +597,15 @@ Jun 26, 2024
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="10" data-categories="MjAyMyUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1694815200000" data-listing-file-modified-sort="1773156403269" data-listing-date-modified-sort="1773156403000" data-listing-reading-time-sort="1" data-listing-word-count-sort="110">
-<div class="thumbnail"><a href="./formacion_post/2023/septiembre_2023_16.html" class="no-external">
+<div class="quarto-post image-right" data-index="10" data-categories="MjAyMyUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1694818800000" data-listing-file-modified-sort="1795767877020" data-listing-date-modified-sort="1795767877000" data-listing-reading-time-sort="1" data-listing-word-count-sort="110">
+<div class="thumbnail"><a href="./formacion_post/2023/septiembre_2023_16.html" class="no-external-icon">
 
 <img loading="lazy" src="./images/formacion.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./formacion_post/2023/septiembre_2023_16.html" class="no-external">Máster en BigData y Data Science aplicado a la Economía y Dirección de Empresas de la UNED</a>
+<a href="./formacion_post/2023/septiembre_2023_16.html" class="no-external-icon">Máster en BigData y Data Science aplicado a la Economía y Dirección de Empresas de la UNED</a>
 </h3>
 <div class="listing-categories">
 
@@ -594,12 +614,14 @@ Jun 26, 2024
 <div class="listing-category" onclick="window.quartoListingCategory('Rm9ybWFjaSVDMyVCM24='); return false;">Formación</div>
 
 </div>
-<div class="delink listing-description"><a href="./formacion_post/2023/septiembre_2023_16.html" class="no-external">
+<div class="listing-description">
+<a href="./formacion_post/2023/septiembre_2023_16.html" class="no-external-icon">
 Máster en BigData y Data Science aplicado a la Economía y Dirección de Empresas de la UNED
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./formacion_post/2023/septiembre_2023_16.html" class="no-external">
+<a href="./formacion_post/2023/septiembre_2023_16.html" class="no-external-icon">
 <div class="listing-date">
 Sep 16, 2023
 </div>
@@ -607,15 +629,15 @@ Sep 16, 2023
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="11" data-categories="MjAyMyUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1694556000000" data-listing-file-modified-sort="1773156403269" data-listing-date-modified-sort="1773156403000" data-listing-reading-time-sort="1" data-listing-word-count-sort="105">
-<div class="thumbnail"><a href="./formacion_post/2023/septiembre_2023_13.html" class="no-external">
+<div class="quarto-post image-right" data-index="11" data-categories="MjAyMyUyQ0Zvcm1hY2klQzMlQjNu" data-listing-date-sort="1694559600000" data-listing-file-modified-sort="1795767877020" data-listing-date-modified-sort="1795767877000" data-listing-reading-time-sort="1" data-listing-word-count-sort="105">
+<div class="thumbnail"><a href="./formacion_post/2023/septiembre_2023_13.html" class="no-external-icon">
 
 <img loading="lazy" src="./images/formacion.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./formacion_post/2023/septiembre_2023_13.html" class="no-external">Curso Online – Programación y análisis de datos con R - 5ª edición, de la Universidad de Salamanca</a>
+<a href="./formacion_post/2023/septiembre_2023_13.html" class="no-external-icon">Curso Online – Programación y análisis de datos con R - 5ª edición, de la Universidad de Salamanca</a>
 </h3>
 <div class="listing-categories">
 
@@ -624,12 +646,14 @@ Sep 16, 2023
 <div class="listing-category" onclick="window.quartoListingCategory('Rm9ybWFjaSVDMyVCM24='); return false;">Formación</div>
 
 </div>
-<div class="delink listing-description"><a href="./formacion_post/2023/septiembre_2023_13.html" class="no-external">
+<div class="listing-description">
+<a href="./formacion_post/2023/septiembre_2023_13.html" class="no-external-icon">
 Curso Online – Programación y análisis de datos con R - 5ª edición
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./formacion_post/2023/septiembre_2023_13.html" class="no-external">
+<a href="./formacion_post/2023/septiembre_2023_13.html" class="no-external-icon">
 <div class="listing-date">
 Sep 13, 2023
 </div>
@@ -718,7 +742,8 @@ Sep 13, 2023
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -727,8 +752,69 @@ Sep 13, 2023
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -742,6 +828,7 @@ Sep 13, 2023
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -904,44 +991,54 @@ Sep 13, 2023
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1018,6 +1115,7 @@ Sep 13, 2023
             interactiveBorder: 10,
             theme: 'quarto',
             placement: 'right',
+            plugins: [hideOnEscAndFocusOut],
             popperOptions: {
               modifiers: [
               {
@@ -1078,6 +1176,9 @@ Sep 13, 2023
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">

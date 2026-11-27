@@ -1,0 +1,15 @@
+{
+  "hash": "f69750cf4cb47451a7c8e7ab62113127",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: Large Language Models tools for R\ndate: '2025-03-29'\ndate-modified: last-modified\ncategories:\n  - \"2025\"\n  - R\n  - Comunidad\n  - Inteligencia Artificial\n  - avances\nexecute: \n  message: false\n  warning: false\n  echo: true\nformat: \n  html: \n    fig-height: 5\n    fig-dpi: 300\n    fig-width: 8.88\n    fig-align: center\nknitr:\n  opts_chunk:\n    out.width: 80%\n    fig.showtext: TRUE\n    collapse: true\n    comment: \"#>\"\nimage: llm_logos_varios.png\n---\n\n\nBuenas.  En R tenemos un rico ecosistema para tratar con modelo de lenguaje. Luis D. Verde Arregoitia ha hecho un recopilatorio muy interesante en  un pequeño libro online. \n\n[Large Language Models tools for R](https://luisdva.github.io/llmsr-book/)\n\nEn el libro hace un repaso por muchas de las herramientas disponibles. Un indispensable si quieres utilizar IA generativa. \n\n![logos](llm_logos_varios.png)\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

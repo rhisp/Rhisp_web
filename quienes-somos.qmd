@@ -18,12 +18,29 @@ La Comunidad la forman sus 706 socios y, de manera más amplia, quienes particip
 
 La composición de la actual junta directiva es:
 
--   Presidente: [Emilio López Cano](https://www.lcano.com/public/es/)
--   Vicepresidente: [José Luis Cañadas Reche](https://muestrear-no-es-pecado.netlify.app/)
--   Secretaria: Mireia Camacho Corrales y Sandra Barragán Andrés (secretaria saliente)
--   Tesorero: [Santiago Mota Herce](https://es.linkedin.com/in/santiagomota)
--   Vocales: Pedro Concejero Cerezo, [Luz Frías Díaz](https://www.linkedin.com/in/luzfrias), Paula López Casado, Carlos Ortega Fernández, Francisco Javier Ibáñez López, [Leonardo Hansa Torres](https://leonardohansa.com/)
+-   Presidente: [Emilio López Cano](https://www.lcano.com/public/es/) (<span id="correo-presidente"></span>)
+-   Vicepresidente: [José Luis Cañadas Reche](https://muestrear-no-es-pecado.netlify.app/) (<span id="correo-vicepresidente"></span>)
+-   Secretaria: Mireia Camacho Corrales (<span id="correo-secretaria"></span>)
+-   Tesorero: [Santiago Mota Herce](https://es.linkedin.com/in/santiagomota) (<span id="correo-tesorero"></span>)
+-   Vocales: Pedro Concejero Cerezo, Sandra Barragán Andrés, Carlos Ortega Fernández, Kamal Antonio Romero Sookoo, Francisco Javier Ibáñez López, Aitor González Amezcua
 
 ## Estatutos
 
 [Link](doc_comunidad/Estatutos-R-es_v2.pdf)
+
+## Contacto
+
+<div id="correo-contacto"></div>
+
+<script>
+// Los correos se ensamblan en el navegador para evitar spambots
+var dominio = "r-es.org";
+var cargos = ["contacto", "presidente", "vicepresidente", "secretaria", "tesorero"];
+cargos.forEach(function(cargo) {
+  var correo = cargo + "@" + dominio;
+  var el = document.getElementById("correo-" + cargo);
+  if (el) {
+    el.innerHTML = '<a href="mailto:' + correo + '">' + correo + "</a>";
+  }
+});
+</script>

@@ -1,24 +1,52 @@
 [
   {
-    "objectID": "grupos-locales.html",
-    "href": "grupos-locales.html",
-    "title": "Grupos locales",
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Comunidad R Hispano",
     "section": "",
-    "text": "La Comunidad R Hispano quiere apoyar las reuniones de grupos locales de usuarios de R en España. Por el momento, existen los siguientes:"
+    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nLarge Language Models tools for R\n\n\n\n2025\n\nR\n\nComunidad\n\nInteligencia Artificial\n\navances\n\n\n\n\n\n\n\n\n\n\n\nMar 29, 2025\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nGran tutorial data table en R MadRid y avisos sobre financiación para expandir el ecosistema data.table\n\n\n\n2025\n\nR\n\nComunidad\n\ntutorial\n\ndata.table\n\nfinanciación\n\n\n\n\n\n\n\n\n\n\n\nMar 3, 2025\n\n2 min\n\n\n\n\n\n\n\n\n\n\n\nR for the Rest of Us\n\n\n\n2025\n\nR\n\nComunidad\n\npodcast\n\nInteligencia Artificial\n\navances\n\n\n\n\n\n\n\n\n\n\n\nMar 2, 2025\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nIA en R\n\n\n\n2025\n\nR\n\nInteligencia Artificial\n\navances\n\n\n\n\n\n\n\n\n\n\n\nMar 1, 2025\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nEjemplo webr\n\n\n\n2023\n\nR\n\nComunidad\n\navances\n\n\n\n\n\n\n\n\n\n\n\nDec 23, 2023\n\n1 min\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "grupos-locales.html#grupos-locales",
-    "href": "grupos-locales.html#grupos-locales",
-    "title": "Grupos locales",
-    "section": "Grupos locales",
-    "text": "Grupos locales\n\nAlmería (blog, twitter)\nAsturias (twitter)\nBarcelona (blog, meetup)\nCanarias (blog, twitter\nCastilla-la-Mancha (R Quixote) (twitter)\nCórdoba (twitter)\nGalicia (portal, twitter)\nMálaga (blog, twitter)\nMadrid (blog, meetup)\nMurcia (twitter)\nSalamanca (portal)\nSevilla (blog, meetup,twitter)\nValencia (blog, twitter, slideshare)\n\nSi conoces o quieres formar otro grupo y darlo a conocer en este página, ponte en contacto con nosotros."
+    "objectID": "hazte_socia.html",
+    "href": "hazte_socia.html",
+    "title": "Hazte Socio/a",
+    "section": "",
+    "text": "Si quieres asociarte a la Comunidad R Hispano, puedes hacerlo rellenando este formulario\n\npolítica de privacidad"
   },
   {
-    "objectID": "formacion_post/2023/septiembre_2023_16.html",
-    "href": "formacion_post/2023/septiembre_2023_16.html",
-    "title": "Máster en BigData y Data Science aplicado a la Economía y Dirección de Empresas de la UNED",
+    "objectID": "enlaces.html",
+    "href": "enlaces.html",
+    "title": "Enlaces",
     "section": "",
-    "text": "Máster en BigData y Data Science aplicado a la Economía y Dirección de Empresas de la UNED\nLa Facultad de Economía de UNED, uno de nuestros patrocinadores en el grupo R-madRid y en pasadas ediciones de nuestras Jornadas, ha lanzado su última edición del “Máster en BigData y Data Science aplicado a la Economía y Dirección de Empresas”. Un programa que no solo es modular, sino que también te brinda la comodidad de ser totalmente online.\n¿Lo mejor de todo? Por ser socio de R-hispano, ¡tienes acceso a un descuento exclusivo!\nDescubre todos los detalles y empieza tu viaje hacia la excelencia en el mundo del Big Data y Data Science aquí: https://www.masterbigdataonline.com/index.php"
+    "text": "R para Ciencia de Datos\nFundamentos de ciencia de datos\nEstadística Aplicada a las Ciencias y a la ingeniería\nIntroducción al software estadístico R"
+  },
+  {
+    "objectID": "enlaces.html#recursos-en-castellano",
+    "href": "enlaces.html#recursos-en-castellano",
+    "title": "Enlaces",
+    "section": "",
+    "text": "R para Ciencia de Datos\nFundamentos de ciencia de datos\nEstadística Aplicada a las Ciencias y a la ingeniería\nIntroducción al software estadístico R"
+  },
+  {
+    "objectID": "blog/Gran_tutorial_data_table_en_R_madRid.html",
+    "href": "blog/Gran_tutorial_data_table_en_R_madRid.html",
+    "title": "Gran tutorial data table en R MadRid y avisos sobre financiación para expandir el ecosistema data.table",
+    "section": "",
+    "text": "El pasado jueves 27 Toby Dylan Hocking (https://github.com/tdhock) impartió un completo tutorial sobre data.table en el grupo R madRid. Podéis ver la presentación completa aquí:\nhttps://player.vimeo.com/video/1061999204?h=46773e71e3\nY la presentación en el área del grupo local:\nhttps://madrid.r-es.org/\nY queremos resaltar dos interesantes informaciones que compartió Toby:\n\nEl ecosistema data.table recibió una financiación de la National Science Foundation para expandirlo y en concreto proporciona 20 becas para traducción, de US$500 cada una, para entre otras cosas (del original inglés que nos presentó):\n\nmake documentation and messages more accessible\nTranslate errors/warnings/messages (potools package can help)\nTranslate most important vignettes (intro, import, reshape)\nTranslate other documentation (cheat sheets, slides, etc)\nPriority: Portuguese, Spanish, Chinese, French, Russian, Arabic, Hindi\nCall for proposals: https://rdatatable-community.github.io/The-Raft/posts/2023-10-17-translation_announcement-toby_hocking/\n\nAdemás proporciona ocho becas de viaje de US$2700 cada una para (igualmente tomado de su presentación):\n\nCandidates should give a talk about data.table at a conference with a relevant audience (potential data.table users or contributors)\nExample: useR! 8-10 Aug 2025, Durham, NC, USA.\nCall for proposals: https://rdatatable-community.github.io/The-Raft/posts/2023-11-01-travel_grant_announcement-community_team/\n\n\nEsperamos que esta información sea de vuestro interés y … en fin, ahí tenéis los enlaces para hacer las propuestas!"
+  },
+  {
+    "objectID": "blog/IA_en_R.html",
+    "href": "blog/IA_en_R.html",
+    "title": "IA en R",
+    "section": "",
+    "text": "Chris Brownlie publica todas las semanas en Linkedin su This Week in R\nHace poco contaba sobre cosas de IA en R, y compartía enlace a un libro escrito en Quarto (cómo no) llamado Large Language Model tools for R.\nTiene buena pinta y en la sección de R packages pódeis encontrar auténticas joyas como ellmer, mall, gander, ollamar, gemini.R o ragnar."
+  },
+  {
+    "objectID": "blog/Large_language_models_for_R.html",
+    "href": "blog/Large_language_models_for_R.html",
+    "title": "Large Language Models tools for R",
+    "section": "",
+    "text": "Buenas. En R tenemos un rico ecosistema para tratar con modelo de lenguaje. Luis D. Verde Arregoitia ha hecho un recopilatorio muy interesante en un pequeño libro online.\nLarge Language Models tools for R\nEn el libro hace un repaso por muchas de las herramientas disponibles. Un indispensable si quieres utilizar IA generativa.\n\n\n\nlogos"
   },
   {
     "objectID": "empleo.html",
@@ -51,32 +79,11 @@
     ]
   },
   {
-    "objectID": "hazte_socia.html",
-    "href": "hazte_socia.html",
-    "title": "Hazte Socio/a",
+    "objectID": "jornadas_post/Jornadas_R_valencia_2025.html",
+    "href": "jornadas_post/Jornadas_R_valencia_2025.html",
+    "title": "IV Congreso de R y XV Jornadas de usuarios de R 5-7 Noviembre 2025",
     "section": "",
-    "text": "Si quieres asociarte a la Comunidad R Hispano, puedes hacerlo rellenando este formulario\n\npolítica de privacidad"
-  },
-  {
-    "objectID": "enlaces.html",
-    "href": "enlaces.html",
-    "title": "Enlaces",
-    "section": "",
-    "text": "R para Ciencia de Datos\nFundamentos de ciencia de datos\nEstadística Aplicada a las Ciencias y a la ingeniería\nIntroducción al software estadístico R"
-  },
-  {
-    "objectID": "enlaces.html#recursos-en-castellano",
-    "href": "enlaces.html#recursos-en-castellano",
-    "title": "Enlaces",
-    "section": "",
-    "text": "R para Ciencia de Datos\nFundamentos de ciencia de datos\nEstadística Aplicada a las Ciencias y a la ingeniería\nIntroducción al software estadístico R"
-  },
-  {
-    "objectID": "blog.html",
-    "href": "blog.html",
-    "title": "Comunidad R Hispano",
-    "section": "",
-    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nLarge Language Models tools for R\n\n\n\n2025\n\nR\n\nComunidad\n\nInteligencia Artificial\n\navances\n\n\n\n\n\n\n\n\n\nMar 29, 2025\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nGran tutorial data table en R MadRid y avisos sobre financiación para expandir el ecosistema data.table\n\n\n\n2025\n\nR\n\nComunidad\n\ntutorial\n\ndata.table\n\nfinanciación\n\n\n\n\n\n\n\n\n\nMar 3, 2025\n\n2 min\n\n\n\n\n\n\n\n\n\n\n\nR for the Rest of Us\n\n\n\n2025\n\nR\n\nComunidad\n\npodcast\n\nInteligencia Artificial\n\navances\n\n\n\n\n\n\n\n\n\nMar 2, 2025\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nIA en R\n\n\n\n2025\n\nR\n\nInteligencia Artificial\n\navances\n\n\n\n\n\n\n\n\n\nMar 1, 2025\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nEjemplo webr\n\n\n\n2023\n\nR\n\nComunidad\n\navances\n\n\n\n\n\n\n\n\n\nDec 23, 2023\n\n1 min\n\n\n\n\nNo matching items"
+    "text": "Nos vamos a Valencia del 5 al 7 de Noviembre de 2025. El año pasado en las jornadas de Sevilla nuestros amigos de Valencia se ofrecieron a hacer las jornadas de 2025, a pesar de la situación por la que se estaba pasando por lo de la DANA.\nPara todos los que amamos R en particular y el análisis de datos en general será un inmenso placer estar allí en Noviembre.\nInscripciones y envío de abstracts. (recuerda que debes ser socio R-hispano para disponer del precio reducido):\n\nXV Jornadas,\n\nSi no eres socio R-hispano, ¡es facilísimo! Simplemente rellena este formulario:\nhttps://docs.google.com/forms/d/1qq2l2we1JvVFjLAKmvqz3CuzQIzouKLU2-h5ekArqJE/edit\nEsperamos veros en Valencia."
   },
   {
     "objectID": "jornadas_post/Jornadas_R_Barcelona.html",
@@ -86,32 +93,159 @@
     "text": "Como todos los años (salvo los de pandemia que nos vimos obligados a suspenderlo) nos juntaRemos en las Jornadas y Congreso de usuarios R, esta vez en Barcelona. Del 15 a 17 de noviembre.\nDetalles y enlaces a toda la información:\nhttps://eventum.upf.edu/101896/detail/ii-congres-de-r-i-xiii-jornades-drusuaris-de-r.html\nLlamada a comunicaciones (¡¡hasta el 12 de septiembre!!):\nhttps://eventum.upf.edu/101896/section/44775/ii-congreso-de-r-y-xiii-jornadas-de-usuarios-de-r.html\nInscripciones (recuerda que debes ser socio R-hispano para disponer del precio reducido):\nhttps://eventum.upf.edu/101896/tickets/ii-congreso-de-r-y-xiii-jornadas-de-usuarios-de-r.html\nSi no eres socio R-hispano, ¡es facilísimo! Simplemente rellena este formulario:\nhttps://docs.google.com/forms/d/1qq2l2we1JvVFjLAKmvqz3CuzQIzouKLU2-h5ekArqJE/edit\nEsperamos veros en Barcelona!"
   },
   {
+    "objectID": "formacion_post/2026/curso_estadistica_aplicada_con_R.html",
+    "href": "formacion_post/2026/curso_estadistica_aplicada_con_R.html",
+    "title": "Cursos estadística aplicada con R. UAM (7ª Edición)",
+    "section": "",
+    "text": "¡¡ Nuevo curso de estadística con R!!\nLa Facultad de Ciencias de la Universidad Autónoma de Madrid (UAM), en colaboración con el Departamento de Bioestadística de GEICAM y la Fundación FUNDAE, organiza la 7º Edición del programa de formación continua en “Estadística Aplicada con R” que se va a impartir en Madrid en 2026 de forma presencial. El programa está compuesto por 8 módulos que pueden ser cursados de forma independiente. A destacar que este año hemos incorporado 2 nuevos módulos, “Introducción práctica a la Estadística Bayesiana con R” y “Agentes de IA para Docencia e Investigación en R”, con la intención de ampliar nuestra oferta formativa; y por otro lado, el contenido de todos los demás módulos ha sido actualizado, desde la anterior edición.\nMódulos y Fechas 2026\n\nIntroducción a R (Opción A) : 7, 8, 9 Abril\n\nIntroducción a R (Opción B) : 14, 15, 16 Abril\nVisualización Interactiva de Datos con el paquete Shiny : 21, 22 Abril\nAgentes de IA para Docencia e Investigación en R: 23, 24 Abril\nMétodos de Regresión y Análisis Multivariante con R : 27, 28, 29, 30 Abril\nEstadística Aplicada a la Investigación Biomédica con R : 6,7, 8 Mayo\nIntroducción práctica a la Estadística Bayesiana con R: 12, 13, 14 Mayo\nMachine Learning con R y tidymodels : 18, 19, 20, 21, 22 Mayo\nAnálisis de Datos Funcionales con R : 26, 27, 28 Mayo\n\nTodos los módulos se impartirán en la Facultad de Ciencias de la UAM. Si quieres obtener más información, lo puedes hacer en la siguiente página, donde también podrás formalizar la matrícula: https://bit.ly/4rovAY1\nSi deseas tener un PDF con el temario detallado, lo puedes obtener dentro de la página anterior o directamente en este link: https://bit.ly/3Oll9GV"
+  },
+  {
+    "objectID": "formacion_post/2023/septiembre_2023_13.html",
+    "href": "formacion_post/2023/septiembre_2023_13.html",
+    "title": "Curso Online – Programación y análisis de datos con R - 5ª edición, de la Universidad de Salamanca",
+    "section": "",
+    "text": "Curso Online – Programación y análisis de datos con R - 5ª edición\nLa Universidad de Salamanca organiza un curso online de programación y análisis de datos con el software R. El objetivo de este curso es que el alumno aprenda a utilizar R para realizar el análisis de sus datos. Comenzaremos desde cero y no es necesario tener conocimientos previos de programación ni de estadística.\nFechas: del 23 octubre de 2023 al 19 de abril de 2024 Actividad acreditada por el departamento de Formación Permanente de la Universidad de Salamanca y por la Comision de Formación continuada de Castilla y León.\nInformación adicional e inscripciones en: https://cursoRonline.usal.es"
+  },
+  {
+    "objectID": "formacion_post/2024/2024-06-26.html",
+    "href": "formacion_post/2024/2024-06-26.html",
+    "title": "Máster en Data Science & Business Analytics (con R software) de la UCLM.",
+    "section": "",
+    "text": "Abierto el plazo de inscripción y matrícula del máster en Máster en Data Science & Business Analytics (con R software) de la UCLM. Web: https://blog.uclm.es/tp-mbsba/ Socios de R-Hispano: 10% de bonificación sobre el precio de matrícula.\nComo resumen, las fundamentales del título son:\n\n📶 Enseñanza on-line 100%.\n📕 Manual elaborado por el 90% del profesorado del máster. Pincha en el enlace y accede a él directamente: Fundamentos de ciencia de datos con R\n\n🧪⛹️‍♂️👩‍⚕️💉👩‍💻🏀🏭 Masterclasses impartidas por profesionales de reconocido prestigio.\n\n💶 Formación FUNDAE.\n💰 10% de bonificación sobre el precio de matrícula si te matriculas antes del 31-de julio-2024.\n📈 Aprendizaje y uso intensivo de R para Data Science y Business Analytics.\n👩‍🎓 Posibilidad de obtención de títulos de Experto y Máster convalidando créditos.\n📐 Cursos de Formación Avanzada Universitaria (CUFAs) si no dispones de título universitario.\n\nLas dudas, a los coordinadores: Gema.faviles@uclm.es y Manuel.vargas@uclm.es"
+  },
+  {
+    "objectID": "formacion_post/2024/grupo_R_Malaga_2024-11-27.html",
+    "href": "formacion_post/2024/grupo_R_Malaga_2024-11-27.html",
+    "title": "Grupo R Málaga retoma sus actividades!",
+    "section": "",
+    "text": "El grupo R de Málaga retoma su actividad de charlas, talleres, conferencias, etc. en diciembre.\nCon sus propias palabras:\nComenzamos con dos cosas importantes\n- cuenta en Linkedin - https://www.linkedin.com/in/rmalaga-grupo-de-usuarios-de-r-69492b33a/\n- cuenta en Bluesky - seguidnos por favor https://bsky.app/profile/rmalaga.bsky.social"
+  },
+  {
+    "objectID": "formacion_post/2025/Microcredencial_R_USAL_2025-05-15.html",
+    "href": "formacion_post/2025/Microcredencial_R_USAL_2025-05-15.html",
+    "title": "Microcredencial Universitaria en Programación en R USAL",
+    "section": "",
+    "text": "La Universidad de Salamanca organiza un curso online de programación y análisis de datos con R. El objetivo de este curso es que el alumnado aprenda a utilizar R para realizar el análisis de sus datos.\nComenzará desde cero y no es necesario tener conocimientos previos de programación ni de estadística.\nEl curso está reconocido como una Microcredencial Universitaria (Ley Orgánica del Sistema Universitario) y se impartirá online.\n\nFechas: 2 junio de 2025 - 30 de junio de 2025\nAcreditaciones: 3 créditos ECTS\nHoras lectivas: 30 horas de teleconferencias síncronas.\nMaterial: Temas desarrollados, código con ejemplos, vídeos resumen.\nPrecio: 200€ (Dirigido a personas entre 25 y 64 años)\n\nInformación adicional e inscripciones en: https://cursoRonline.usal.es"
+  },
+  {
+    "objectID": "formacion_post/2025/master_uclm.html",
+    "href": "formacion_post/2025/master_uclm.html",
+    "title": "Máster en Data Science & Business Analytics (con R software)",
+    "section": "",
+    "text": "La Universidad de Castilla-La Mancha: https://blog.uclm.es/tp-mbsba/, vuelve a impartir el Máster en Data Science & Business Analytics (con R software).\nLos SOCIOS de R-Hispano tenemos una bonificación del 10% sobre el precio de matrícula.\n\n📶Enseñanza on-line 100%.\n📕 Manual elaborado por el 90% del profesorado del máster. Pincha en el enlace y accede a él directamente: Fundamentos de ciencia de datos con R\n🧪⛹️‍♂️👩‍⚕️💉👩‍💻🏀🏭 Masterclasses impartidas por profesionales de reconocido prestigio. 💶Formación FUNDAE.\n💰10% de bonificación sobre el precio de matrícula si te matriculas antes del 31-de julio-2025.\n📈Aprendizaje y uso intensivo de R para Data Science y Business Analytics.\n👩‍🎓Posibilidad de obtención de títulos de Experto y Máster convalidando créditos.\n📐Cursos de Formación Avanzada Universitaria (CUFAs) si no dispones de título universitario.\n\n👩‍🏫 Inscríbete en el máster en Data Science & Business Analytics (con R software) de la Universidad de Castilla-La Mancha: https://blog.uclm.es/tp-mbsba/"
+  },
+  {
+    "objectID": "empleo_post/2024/empleo_40db.html",
+    "href": "empleo_post/2024/empleo_40db.html",
+    "title": "Oferta empleo en 40db",
+    "section": "",
+    "text": "Como parte de nuestra labor es divulgar ofertas de empleo. Hemos visto esta oferta en linkedin.\n40db oferta\nLa descripción es:\nBuscamos incorporar a 40dB., agencia de investigación social y de mercado, una persona con perfil de investigación cuantitativa y experiencia laboral.\nSi quieres formar parte de una empresa pionera, dinámica e inclusiva, con un equipo excepcional (acogedor, vivo y muy cualificado), escríbenos a info@40db.es\nQué perfil buscamos: ▪ Dominio de R ▪ Fluidez en técnicas cuantitativas avanzadas ▪ Buena capacidad de expresión oral y escrita ▪ Capacidad analítica ▪ Capacidad resolutiva, sentido común, alta empatía ▪ Nivel alto de inglés (hablado y escrito)\nTrabajar en 40dB.: ▪ Contrato indefinido desde el primer día ▪ Trabajo híbrido y horario flexible ▪ 25 días de vacaciones+ 5 días de asuntos propios+ día libre por cumpleaños ▪ Seguro médico privado con cobertura completa y seguro dental básico al cumplir un año en 40Db. ▪ Tarjeta transporte para desplazamientos a la oficina ▪ Regalos de navidad y cumpleaños ▪ Viste como quieras y te sientas cómodo/a ▪ Apoyamos y promovemos formación continua/planes de carrera ▪ Oficina en un lugar mágico del centro de Madrid",
+    "crumbs": [
+      "Post empleo",
+      "2024",
+      "Oferta empleo en 40db"
+    ]
+  },
+  {
+    "objectID": "formacion_post.html",
+    "href": "formacion_post.html",
+    "title": "Comunidad R Hispano",
+    "section": "",
+    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nCursos estadística aplicada con R. UAM (7ª Edición)\n\n\n\n2026\n\nFormación\n\n\n\n\n\n\n\n\n\n\n\nMar 10, 2026\n\n2 min\n\n\n\n\n\n\n\n\n\n\n\nCursos para aprender R\n\n\n\n2026\n\nFormación\n\n\n\n\n\n\n\n\n\n\n\nJan 27, 2026\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nMáster en Data Science & Business Analytics (con R software)\n\n\n\n2025\n\nFormación\n\n\n\n\n\n\n\n\n\n\n\nJul 17, 2025\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nMicrocredencial Universitaria en Programación en R USAL\n\n\n\n2025\n\nFormación\n\n\n\n\n\n\n\n\n\n\n\nMay 15, 2025\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nGeospatialworld este año es en Madrid\n\n\n\n2025\n\nFormación\n\n\n\n\n\n\n\n\n\n\n\nFeb 28, 2025\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nConcurso Visualización R Asturias\n\n\n\n2025\n\nFormación\n\n\n\n\n\n\n\n\n\n\n\nFeb 27, 2025\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nEstadística Aplicada con R\n\n\n\n2024\n\nFormación\n\n\n\n\n\n\n\n\n\n\n\nDec 19, 2024\n\n2 min\n\n\n\n\n\n\n\n\n\n\n\nMaster BigData y Data Science UNED\n\n\n\n2024\n\nFormación\n\n\n\n\n\n\n\n\n\n\n\nNov 29, 2024\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nGrupo R Málaga retoma sus actividades!\n\n\n\n2024\n\nFormación\n\n\n\n\n\n\n\n\n\n\n\nNov 27, 2024\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nMáster en Data Science & Business Analytics (con R software) de la UCLM.\n\n\n\n2024\n\nFormación\n\n\n\n\n\n\n\n\n\n\n\nJun 26, 2024\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nMáster en BigData y Data Science aplicado a la Economía y Dirección de Empresas de la UNED\n\n\n\n2023\n\nFormación\n\n\n\n\n\n\n\n\n\n\n\nSep 16, 2023\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nCurso Online – Programación y análisis de datos con R - 5ª edición, de la Universidad de Salamanca\n\n\n\n2023\n\nFormación\n\n\n\n\n\n\n\n\n\n\n\nSep 13, 2023\n\n1 min\n\n\n\n\nNo matching items"
+  },
+  {
     "objectID": "Empleo_post.html",
     "href": "Empleo_post.html",
     "title": "Comunidad R Hispano",
     "section": "",
-    "text": "Order By\n       Default\n         \n          Title\n        \n         \n          Date - Oldest\n        \n         \n          Date - Newest\n        \n     \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nOferta empleo en Barcelona Supercomputing Center\n\n\n\n\n\n\n2024\n\n\nEmpleo\n\n\n\n\n\n\n\n\n\nNov 18, 2024\n\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\n\nOferta empleo en 40db\n\n\n\n\n\n\n2023\n\n\nEmpleo\n\n\n\n\n\n\n\n\n\nNov 12, 2024\n\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\n\nConvocatoria contrato en URJC\n\n\n\n\n\n\n2023\n\n\nEmpleo\n\n\n\n\n\n\n\n\n\nDec 20, 2023\n\n\n1 min\n\n\n\n\n\n\nNo matching items"
+    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nOferta empleo en Barcelona Supercomputing Center\n\n\n\n2024\n\nEmpleo\n\n\n\n\n\n\n\n\n\n\n\nNov 18, 2024\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nOferta empleo en 40db\n\n\n\n2023\n\nEmpleo\n\n\n\n\n\n\n\n\n\n\n\nNov 12, 2024\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nConvocatoria contrato en URJC\n\n\n\n2023\n\nEmpleo\n\n\n\n\n\n\n\n\n\n\n\nDec 20, 2023\n\n1 min\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "Jornadas_post.html",
     "href": "Jornadas_post.html",
     "title": "Comunidad R Hispano",
     "section": "",
-    "text": "La Comunidad R Hispano organiza anualmente unas jornadas nacionales con el objetivo de proporcionar un punto de encuentro a los usuarios de R, fomentar la colaboración entre ellos en un ambiente multidisciplinar, divulgar el conocimiento del lenguaje y sus posibilidades y promover el uso de R.\n\nXV Jornadas, 2025, Valencia\nXIV Jornadas, 2024, Sevilla Abstracts\nXIII Jornadas, 2023, Barcelona\nXII Jornadas, 2022, Córdoba\nXI Jornadas, 2019, Madrid\nX Jornadas, 2018, Murcia\nIX Jornadas, 2017, Granada\nVIII Jornadas, 2016, Albacete\nVII Jornadas, 2015, Salamanca\nVI Jornadas, 2014, Santiago de Compostela\nV Jornadas, 2013, Zaragoza\nIV Jornadas, 2012, Barcelona\nIII Jornadas, 2011, Madrid\nII Jornadas, 2010, Mieres (Asturias)\nI Jornadas, 2009, Murcia\n\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nIV Congreso de R y XV Jornadas de usuarios de R 5-7 Noviembre 2025\n\n\n\n2025\n\nJornadas\n\n\n\n\n\n\n\n\n\nMar 27, 2025\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nIII Congreso de R y XIV Jornadas de usuarios de R 6-8 Noviembre 2024\n\n\n\n2024\n\nJornadas\n\n\n\n\n\n\n\n\n\nSep 16, 2024\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nII Congreso de R y XIII Jornadas de usuarios de R 15-17 Noviembre 2023\n\n\n\n2023\n\nJornadas\n\n\n\n\n\n\n\n\n\nAug 16, 2023\n\n1 min\n\n\n\n\nNo matching items"
+    "text": "La Comunidad R Hispano organiza anualmente unas jornadas nacionales con el objetivo de proporcionar un punto de encuentro a los usuarios de R, fomentar la colaboración entre ellos en un ambiente multidisciplinar, divulgar el conocimiento del lenguaje y sus posibilidades y promover el uso de R.\n\nXV Jornadas, 2025, Valencia\nXIV Jornadas, 2024, Sevilla Abstracts\nXIII Jornadas, 2023, Barcelona\nXII Jornadas, 2022, Córdoba\nXI Jornadas, 2019, Madrid\nX Jornadas, 2018, Murcia\nIX Jornadas, 2017, Granada\nVIII Jornadas, 2016, Albacete\nVII Jornadas, 2015, Salamanca\nVI Jornadas, 2014, Santiago de Compostela\nV Jornadas, 2013, Zaragoza\nIV Jornadas, 2012, Barcelona\nIII Jornadas, 2011, Madrid\nII Jornadas, 2010, Mieres (Asturias)\nI Jornadas, 2009, Murcia\n\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nIV Congreso de R y XV Jornadas de usuarios de R 5-7 Noviembre 2025\n\n\n\n2025\n\nJornadas\n\n\n\n\n\n\n\n\n\n\n\nMar 27, 2025\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nIII Congreso de R y XIV Jornadas de usuarios de R 6-8 Noviembre 2024\n\n\n\n2024\n\nJornadas\n\n\n\n\n\n\n\n\n\n\n\nSep 16, 2024\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nII Congreso de R y XIII Jornadas de usuarios de R 15-17 Noviembre 2023\n\n\n\n2023\n\nJornadas\n\n\n\n\n\n\n\n\n\n\n\nAug 16, 2023\n\n1 min\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Web de la comunidad R-Hispano",
+    "objectID": "empleo_post/2024/empleo_BSC.html",
+    "href": "empleo_post/2024/empleo_BSC.html",
+    "title": "Oferta empleo en Barcelona Supercomputing Center",
     "section": "",
-    "text": "Nos puedes encontrar en Twitter\n\n\nLink"
+    "text": "Como parte de nuestra labor es divulgar ofertas de empleo, y esta resulta especialmente interesante, 158 becas de 4 años (!).\nBSC AI4Science Fellowships (AI4S)\nTomado de esta página (originalmente en inglés):\n“Through this program, the BSC-CNS will offer 158 four-year fellowships to highly qualified scientific and research personnel, providing them with all the necessary tools to develop their potential, deepen their skills and knowledge in a stimulating, international, and interdisciplinary environment. Fellows will also have access to a wide range of courses, in collaboration with various units of the center, to facilitate high-quality research and the acquisition of technical, personal, leadership, communication, and team management skills.”\nHacia la mitad de la página encontraréis los perfiles que se buscan.",
+    "crumbs": [
+      "Post empleo",
+      "2024",
+      "Oferta empleo en Barcelona Supercomputing Center"
+    ]
   },
   {
-    "objectID": "index.html#estatutos",
-    "href": "index.html#estatutos",
-    "title": "Web de la comunidad R-Hispano",
+    "objectID": "empleo_post/2023/convocatorio_contrato_urjc.html",
+    "href": "empleo_post/2023/convocatorio_contrato_urjc.html",
+    "title": "Convocatoria contrato en URJC",
     "section": "",
-    "text": "Link"
+    "text": "Acaba de publicarse la convocatoria oficial para un candidato/a que tenga un máster oficial, para continuar con el doctorado en el contexto de este proyecto. Convocatoria: https://www.urjc.es/images/Investigacion/i-d-i/convocatorias/cargo_proyectos/M3266-5016_c.pdf\nInscripción: https://gestion2.urjc.es/convocatoria/M3266-5016\n\nPlazo de inscripción: del 20-12-2023 a las 00:00 hasta el 12-01-2024 a las 23:59.\nEs posible que el registro de inscripción no esté disponible algunos días entre el 23-12-2023 y el 07-01-2024, ambos inclusive.\n\n\nResumen del perfil:\nImprescindible Máster Oficial que habilite para inscribirse en nuestro programa de Doctorado TIC. En una línea afín al proyecto: ciencia de datos, minería de datos, estadística, computación, etc.\n\nExperiencia en programación con R. Se puede valorar también experiencia con Python, Java u otro lenguaje de programación.\nExperiencia con bases de datos, mejor si están relacionadas con biología, datos ómicos o similar.\nInterés por desarrollar conceptos y herramientas de investigación reproducible y workflows/pipelines de datos.\nEs positiva cualquier otra experiencia con datos que aparecerán en el proyecto: análisis de imágenes, datos climáticos, GIS. Imprescindible buen dominio de inglés (lectura/escritura/conversación).\nResumen del proyecto: https://cordis.europa.eu/project/id/101135314",
+    "crumbs": [
+      "Post empleo",
+      "2023",
+      "Convocatoria contrato en URJC"
+    ]
+  },
+  {
+    "objectID": "contacto.html",
+    "href": "contacto.html",
+    "title": "Contacto",
+    "section": "",
+    "text": "Para cuestiones genéricas sobre esta página, puedes escribir a edicion@r-es.org, aunque si la pregunta se refiere a formación o empleo, puedes hacerlo a las direcciones de correo específicas formacion@r-es.org y empleo@r-es.org.\nSi quieres asociarte a la Comunidad R Hispano, puedes hacerlo rellenando este formulario\nPara otras cuestiones, puedes contactar con alguno de los cargos electos de la Comunidad R Hispano: presidente@r-es.org, vicepresidente@r-es.org, tesorero@r-es.org o secretario@r-es.org.\npolítica de privacidad"
+  },
+  {
+    "objectID": "formacion_post/2025/Geospatialworld_2025-02-28.html",
+    "href": "formacion_post/2025/Geospatialworld_2025-02-28.html",
+    "title": "Geospatialworld este año es en Madrid",
+    "section": "",
+    "text": "Para los que os dedicáis al mundo de visualización o análisis geográfico, resulta interesante que este congreso tan especializado se desarrolle este año (22-25 de abril) en Madrid:\nhttps://geospatialworld.net/gwf/2025/index.php\nEl programa técnico (que incluye ciencia de datos) todavía no está publicado, pero se podrá encontrar aquí:\nhttps://geospatialworld.net/gwf/2025/index.php"
+  },
+  {
+    "objectID": "formacion_post/2025/Concurso_viz_Asturias_2025-02-27.html",
+    "href": "formacion_post/2025/Concurso_viz_Asturias_2025-02-27.html",
+    "title": "Concurso Visualización R Asturias",
+    "section": "",
+    "text": "El grupo local R de Asturias (https://twitter.com/grupoRasturias) ha lanzado un reto de visualización con R, en realidad un concurso, ¡la 4ª edición!. Extraído de su web:\nThe price amount is three hundred euros (300 €) for the first prize and one hundred euros (100 €) for the second prize.\nLa visualización y en general el proceso se debe hacer con R y con una tabla de datos concreta: school database del paquete collegeScorecard .\nAquí podéis encontrar todas las reglas para participar en el concurso. IMPORTANTE: SE DEBE ENTREGAR LA ENTRADA EN CONCURSO DURANTE MARZO 2025, el concurso se fallará en Abril 2025:\nhttps://github.com/grupoRasturias/dataviz-contest-2025/blob/main/bases_es.md\nAnimamos a la comunidad a participar en este interesantísimo reto."
+  },
+  {
+    "objectID": "formacion_post/2024/Master_UNED_2024-11-29.html",
+    "href": "formacion_post/2024/Master_UNED_2024-11-29.html",
+    "title": "Master BigData y Data Science UNED",
+    "section": "",
+    "text": "La Facultad de Economía de UNED, patrocinador desde hace muchos años del grupo R-madRid, ha lanzado la octava edición (2025) del “Máster en BigData y Data Science aplicado a la Economía y Dirección de Empresas”. Un programa que no solo es modular, sino que también te brinda la comodidad de ser totalmente online.\n¿Lo mejor de todo? Solo por ser socio R-hispano, ¡tienes acceso a un descuento exclusivo! Descubre todos los detalles y empieza tu viaje hacia la excelencia en el mundo del Big Data y Data Science aquí: https://www.masterbigdataonline.com/index.php\n¡No dejes pasar esta oportunidad!"
+  },
+  {
+    "objectID": "formacion_post/2024/UAM_Estadistica_Aplicada_con_R.html",
+    "href": "formacion_post/2024/UAM_Estadistica_Aplicada_con_R.html",
+    "title": "Estadística Aplicada con R",
+    "section": "",
+    "text": "Jesús Herranz, ilustre eRReRo, nos envía la siguiente convocatoria de cursos:\nLa Facultad de Ciencias de la Universidad Autónoma de Madrid (UAM), en colaboración con los Departamentos de Bioestadística de GEICAM y del Instituto IMDEA Alimentación, organiza la 6º Edición del programa de formación continua en “Estadística Aplicada con R” que se va a impartir en Madrid en 2025 de forma presencial.\nEl programa está compuesto por 10 módulos que pueden ser cursados de forma independiente. A destacar que este año hemos incorporado 2 nuevos módulos, “Análisis de Datos Funcionales con R” y “Análisis Estadístico de Redes con R”, con la intención de ampliar nuestra oferta formativa; y por otro lado, el contenido de todos los demás módulos ha sido actualizado, desde la anterior edición.\nMódulos y Fechas 2025\n1. Introducción a R (Opción A) : 24, 25, 26 Marzo\n1. Introducción a R (Opción B) : 31 Marzo, 1, 2 Abril\n2. Visualización Interactiva de Datos con el paquete Shiny: 8, 9 Abril\n3. Métodos de Regresión y Análisis Multivariante con R : 22, 23, 24 Abril\n4. Métodos de Regresión Avanzados Investigación en Ciencias Naturales con R : 6, 7, 8 Mayo\n5. Estadística Aplicada a la Investigación Biomédica con R : 19, 20, 21 Mayo\n6. Modelos Mixtos con R : 27, 28, 29 Mayo\n7. Machine Learning con R y tidymodels : 2, 3, 4, 5, 6 Junio\n8. Deep Learning con R : 9, 10, 11 Junio\n9. Análisis de Datos Funcionales con R : 17, 18 Junio\n10. Análisis Estadístico de Redes con R : 23, 24 Junio\nTodos los módulos se impartirán en la Facultad de Ciencias de la UAM.\nSi quieres obtener más información, lo puedes hacer en la siguiente página, donde también podrás formalizar la matrícula: https://tinyurl.com/4r9972tx\nSi deseas tener un PDF con el temario detallado, lo puedes obtener dentro de la página anterior o directamente en este link: https://tinyurl.com/yey89bma"
+  },
+  {
+    "objectID": "formacion_post/2023/septiembre_2023_16.html",
+    "href": "formacion_post/2023/septiembre_2023_16.html",
+    "title": "Máster en BigData y Data Science aplicado a la Economía y Dirección de Empresas de la UNED",
+    "section": "",
+    "text": "Máster en BigData y Data Science aplicado a la Economía y Dirección de Empresas de la UNED\nLa Facultad de Economía de UNED, uno de nuestros patrocinadores en el grupo R-madRid y en pasadas ediciones de nuestras Jornadas, ha lanzado su última edición del “Máster en BigData y Data Science aplicado a la Economía y Dirección de Empresas”. Un programa que no solo es modular, sino que también te brinda la comodidad de ser totalmente online.\n¿Lo mejor de todo? Por ser socio de R-hispano, ¡tienes acceso a un descuento exclusivo!\nDescubre todos los detalles y empieza tu viaje hacia la excelencia en el mundo del Big Data y Data Science aquí: https://www.masterbigdataonline.com/index.php"
+  },
+  {
+    "objectID": "formacion_post/2026/formacion_R_2026.html",
+    "href": "formacion_post/2026/formacion_R_2026.html",
+    "title": "Cursos para aprender R",
+    "section": "",
+    "text": "En la última reunión del grupo R-madRid (¡celebramos nuestra reunión número 100!) hubo una pregunta de un/a asistente sobre recursos para aprender R.\nRecordamos que nuestra asociación fue requerida por datos.gob.es allá por 2021 para proporcionar un listado de recursos formativos contrastados, especialmente disponibles online, de nuestro entorno de análisis preferido. Sigue disponible aquí, y dicen que está actualizado en 2024:\nhttps://datos.gob.es/es/noticias/cursos-para-aprender-mas-sobre-r\nSin embargo hemos comprobado que algunos de ellos no están disponibles, pero sobre todo que probablemente no añade otros recursos que hayan aparecido más recientemente.\nPor tanto, esta entrada solicita información a todos en R-hispano:\n¿Qué recursos -preferiblemente accesibles online, y en castellano- son especialmente recomendables?\nAsimismo, opiniones sobre los recursos listados -si alguno/a los habéis consultado-, tanto positivas como negativas, para que con todas estas informaciones preparemos un listado actualizado que podemos publicar por aquí (llegado el caso incluso comunicarlo a datos.gob.es para que actualicen esa página).\nPor favor escribid al buzón de correo electrónico formacion@r-es.org"
+  },
+  {
+    "objectID": "jornadas_post/Jornadas_R_sevilla.html",
+    "href": "jornadas_post/Jornadas_R_sevilla.html",
+    "title": "III Congreso de R y XIV Jornadas de usuarios de R 6-8 Noviembre 2024",
+    "section": "",
+    "text": "Jornadas de R en Sevilla"
   },
   {
     "objectID": "quienes-somos.html",
@@ -132,7 +266,7 @@
     "href": "quienes-somos.html#quiénes-forman-la-comunidad",
     "title": "¿Quiénes somos?",
     "section": "¿Quiénes forman la Comunidad?",
-    "text": "¿Quiénes forman la Comunidad?\nLa Comunidad la forman sus 706 socios y, de manera más amplia, quienes participan en sus actividades.\nLa composición de la actual junta directiva es:\n\nPresidente: Emilio López Cano\nVicepresidente: José Luis Cañadas Reche\nSecretaria: Mireia Camacho Corrales y Sandra Barragán Andrés (secretaria saliente)\nTesorero: Santiago Mota Herce\nVocales: Pedro Concejero Cerezo, Luz Frías Díaz, Paula López Casado, Carlos Ortega Fernández, Francisco Javier Ibáñez López, Leonardo Hansa Torres"
+    "text": "¿Quiénes forman la Comunidad?\nLa Comunidad la forman sus 706 socios y, de manera más amplia, quienes participan en sus actividades.\nLa composición de la actual junta directiva es:\n\nPresidente: Emilio López Cano ()\nVicepresidente: José Luis Cañadas Reche ()\nSecretaria: Mireia Camacho Corrales y (secretaria saliente) ()\nTesorero: Santiago Mota Herce ()\nVocales: Pedro Concejero Cerezo, Sandra Barragán Andrés, Carlos Ortega Fernández, Kamal Antonio Romero Sookook, Francisco Javier Ibáñez López, Leonardo Hansa Torres"
   },
   {
     "objectID": "quienes-somos.html#estatutos",
@@ -142,143 +276,25 @@
     "text": "Estatutos\nLink"
   },
   {
-    "objectID": "empleo_post/2023/convocatorio_contrato_urjc.html",
-    "href": "empleo_post/2023/convocatorio_contrato_urjc.html",
-    "title": "Convocatoria contrato en URJC",
-    "section": "",
-    "text": "Acaba de publicarse la convocatoria oficial para un candidato/a que tenga un máster oficial, para continuar con el doctorado en el contexto de este proyecto. Convocatoria: https://www.urjc.es/images/Investigacion/i-d-i/convocatorias/cargo_proyectos/M3266-5016_c.pdf\nInscripción: https://gestion2.urjc.es/convocatoria/M3266-5016\n\nPlazo de inscripción: del 20-12-2023 a las 00:00 hasta el 12-01-2024 a las 23:59.\nEs posible que el registro de inscripción no esté disponible algunos días entre el 23-12-2023 y el 07-01-2024, ambos inclusive.\n\n\nResumen del perfil:\nImprescindible Máster Oficial que habilite para inscribirse en nuestro programa de Doctorado TIC. En una línea afín al proyecto: ciencia de datos, minería de datos, estadística, computación, etc.\n\nExperiencia en programación con R. Se puede valorar también experiencia con Python, Java u otro lenguaje de programación.\nExperiencia con bases de datos, mejor si están relacionadas con biología, datos ómicos o similar.\nInterés por desarrollar conceptos y herramientas de investigación reproducible y workflows/pipelines de datos.\nEs positiva cualquier otra experiencia con datos que aparecerán en el proyecto: análisis de imágenes, datos climáticos, GIS. Imprescindible buen dominio de inglés (lectura/escritura/conversación).\nResumen del proyecto: https://cordis.europa.eu/project/id/101135314",
-    "crumbs": [
-      "Post empleo",
-      "2023",
-      "Convocatoria contrato en URJC"
-    ]
+    "objectID": "quienes-somos.html#contacto",
+    "href": "quienes-somos.html#contacto",
+    "title": "¿Quiénes somos?",
+    "section": "Contacto",
+    "text": "Contacto"
   },
   {
-    "objectID": "blog/Ejemplo_webr.html",
-    "href": "blog/Ejemplo_webr.html",
-    "title": "Ejemplo webr",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Web de la comunidad R-Hispano",
     "section": "",
-    "text": "Hay nueva tecnología, usar R dentro de la web. Dale a Run Code"
+    "text": "Nos puedes encontrar en Twitter\n\n\nLink"
   },
   {
-    "objectID": "jornadas_post/Jornadas_R_sevilla.html",
-    "href": "jornadas_post/Jornadas_R_sevilla.html",
-    "title": "III Congreso de R y XIV Jornadas de usuarios de R 6-8 Noviembre 2024",
+    "objectID": "index.html#estatutos",
+    "href": "index.html#estatutos",
+    "title": "Web de la comunidad R-Hispano",
     "section": "",
-    "text": "Jornadas de R en Sevilla"
-  },
-  {
-    "objectID": "contacto.html",
-    "href": "contacto.html",
-    "title": "Contacto",
-    "section": "",
-    "text": "Para cuestiones genéricas sobre esta página, puedes escribir a edicion@r-es.org, aunque si la pregunta se refiere a formación o empleo, puedes hacerlo a las direcciones de correo específicas formacion@r-es.org y empleo@r-es.org.\nSi quieres asociarte a la Comunidad R Hispano, puedes hacerlo rellenando este formulario\nPara otras cuestiones, puedes contactar con alguno de los cargos electos de la Comunidad R Hispano: presidente@r-es.org, vicepresidente@r-es.org, tesorero@r-es.org o secretario@r-es.org.\npolítica de privacidad"
-  },
-  {
-    "objectID": "formacion_post.html",
-    "href": "formacion_post.html",
-    "title": "Comunidad R Hispano",
-    "section": "",
-    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nCursos estadística aplicada con R. UAM (7ª Edición)\n\n\n\n2026\n\nFormación\n\n\n\n\n\n\n\n\n\nMar 10, 2026\n\n2 min\n\n\n\n\n\n\n\n\n\n\n\nCursos para aprender R\n\n\n\n2026\n\nFormación\n\n\n\n\n\n\n\n\n\nJan 27, 2026\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nMáster en Data Science & Business Analytics (con R software)\n\n\n\n2025\n\nFormación\n\n\n\n\n\n\n\n\n\nJul 17, 2025\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nMicrocredencial Universitaria en Programación en R USAL\n\n\n\n2025\n\nFormación\n\n\n\n\n\n\n\n\n\nMay 15, 2025\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nGeospatialworld este año es en Madrid\n\n\n\n2025\n\nFormación\n\n\n\n\n\n\n\n\n\nFeb 28, 2025\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nConcurso Visualización R Asturias\n\n\n\n2025\n\nFormación\n\n\n\n\n\n\n\n\n\nFeb 27, 2025\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nEstadística Aplicada con R\n\n\n\n2024\n\nFormación\n\n\n\n\n\n\n\n\n\nDec 19, 2024\n\n2 min\n\n\n\n\n\n\n\n\n\n\n\nMaster BigData y Data Science UNED\n\n\n\n2024\n\nFormación\n\n\n\n\n\n\n\n\n\nNov 29, 2024\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nGrupo R Málaga retoma sus actividades!\n\n\n\n2024\n\nFormación\n\n\n\n\n\n\n\n\n\nNov 27, 2024\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nMáster en Data Science & Business Analytics (con R software) de la UCLM.\n\n\n\n2024\n\nFormación\n\n\n\n\n\n\n\n\n\nJun 26, 2024\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nMáster en BigData y Data Science aplicado a la Economía y Dirección de Empresas de la UNED\n\n\n\n2023\n\nFormación\n\n\n\n\n\n\n\n\n\nSep 16, 2023\n\n1 min\n\n\n\n\n\n\n\n\n\n\n\nCurso Online – Programación y análisis de datos con R - 5ª edición, de la Universidad de Salamanca\n\n\n\n2023\n\nFormación\n\n\n\n\n\n\n\n\n\nSep 13, 2023\n\n1 min\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "formacion_post/2023/septiembre_2023_13.html",
-    "href": "formacion_post/2023/septiembre_2023_13.html",
-    "title": "Curso Online – Programación y análisis de datos con R - 5ª edición, de la Universidad de Salamanca",
-    "section": "",
-    "text": "Curso Online – Programación y análisis de datos con R - 5ª edición\nLa Universidad de Salamanca organiza un curso online de programación y análisis de datos con el software R. El objetivo de este curso es que el alumno aprenda a utilizar R para realizar el análisis de sus datos. Comenzaremos desde cero y no es necesario tener conocimientos previos de programación ni de estadística.\nFechas: del 23 octubre de 2023 al 19 de abril de 2024 Actividad acreditada por el departamento de Formación Permanente de la Universidad de Salamanca y por la Comision de Formación continuada de Castilla y León.\nInformación adicional e inscripciones en: https://cursoRonline.usal.es"
-  },
-  {
-    "objectID": "formacion_post/2024/2024-06-26.html",
-    "href": "formacion_post/2024/2024-06-26.html",
-    "title": "Máster en Data Science & Business Analytics (con R software) de la UCLM.",
-    "section": "",
-    "text": "Abierto el plazo de inscripción y matrícula del máster en Máster en Data Science & Business Analytics (con R software) de la UCLM. Web: https://blog.uclm.es/tp-mbsba/ Socios de R-Hispano: 10% de bonificación sobre el precio de matrícula.\nComo resumen, las fundamentales del título son:\n\n📶 Enseñanza on-line 100%.\n📕 Manual elaborado por el 90% del profesorado del máster. Pincha en el enlace y accede a él directamente: Fundamentos de ciencia de datos con R\n\n🧪⛹️‍♂️👩‍⚕️💉👩‍💻🏀🏭 Masterclasses impartidas por profesionales de reconocido prestigio.\n\n💶 Formación FUNDAE.\n💰 10% de bonificación sobre el precio de matrícula si te matriculas antes del 31-de julio-2024.\n📈 Aprendizaje y uso intensivo de R para Data Science y Business Analytics.\n👩‍🎓 Posibilidad de obtención de títulos de Experto y Máster convalidando créditos.\n📐 Cursos de Formación Avanzada Universitaria (CUFAs) si no dispones de título universitario.\n\nLas dudas, a los coordinadores: Gema.faviles@uclm.es y Manuel.vargas@uclm.es"
-  },
-  {
-    "objectID": "empleo_post/2024/empleo_40db.html",
-    "href": "empleo_post/2024/empleo_40db.html",
-    "title": "Oferta empleo en 40db",
-    "section": "",
-    "text": "Como parte de nuestra labor es divulgar ofertas de empleo. Hemos visto esta oferta en linkedin.\n40db oferta\nLa descripción es:\nBuscamos incorporar a 40dB., agencia de investigación social y de mercado, una persona con perfil de investigación cuantitativa y experiencia laboral.\nSi quieres formar parte de una empresa pionera, dinámica e inclusiva, con un equipo excepcional (acogedor, vivo y muy cualificado), escríbenos a info@40db.es\nQué perfil buscamos: ▪ Dominio de R ▪ Fluidez en técnicas cuantitativas avanzadas ▪ Buena capacidad de expresión oral y escrita ▪ Capacidad analítica ▪ Capacidad resolutiva, sentido común, alta empatía ▪ Nivel alto de inglés (hablado y escrito)\nTrabajar en 40dB.: ▪ Contrato indefinido desde el primer día ▪ Trabajo híbrido y horario flexible ▪ 25 días de vacaciones+ 5 días de asuntos propios+ día libre por cumpleaños ▪ Seguro médico privado con cobertura completa y seguro dental básico al cumplir un año en 40Db. ▪ Tarjeta transporte para desplazamientos a la oficina ▪ Regalos de navidad y cumpleaños ▪ Viste como quieras y te sientas cómodo/a ▪ Apoyamos y promovemos formación continua/planes de carrera ▪ Oficina en un lugar mágico del centro de Madrid",
-    "crumbs": [
-      "Post empleo",
-      "2024",
-      "Oferta empleo en 40db"
-    ]
-  },
-  {
-    "objectID": "empleo_post/2024/empleo_bolivia.html",
-    "href": "empleo_post/2024/empleo_bolivia.html",
-    "title": "Test oferta empleo, borrar",
-    "section": "",
-    "text": "Oferta “fake” de empleo en Bolivia, no es real.",
-    "crumbs": [
-      "Post empleo",
-      "2024",
-      "Test oferta empleo, borrar"
-    ]
-  },
-  {
-    "objectID": "empleo_post/2024/empleo_BSC.html",
-    "href": "empleo_post/2024/empleo_BSC.html",
-    "title": "Oferta empleo en Barcelona Supercomputing Center",
-    "section": "",
-    "text": "Como parte de nuestra labor es divulgar ofertas de empleo, y esta resulta especialmente interesante, 158 becas de 4 años (!).\nBSC AI4Science Fellowships (AI4S)\nTomado de esta página (originalmente en inglés):\n“Through this program, the BSC-CNS will offer 158 four-year fellowships to highly qualified scientific and research personnel, providing them with all the necessary tools to develop their potential, deepen their skills and knowledge in a stimulating, international, and interdisciplinary environment. Fellows will also have access to a wide range of courses, in collaboration with various units of the center, to facilitate high-quality research and the acquisition of technical, personal, leadership, communication, and team management skills.”\nHacia la mitad de la página encontraréis los perfiles que se buscan.",
-    "crumbs": [
-      "Post empleo",
-      "2024",
-      "Oferta empleo en Barcelona Supercomputing Center"
-    ]
-  },
-  {
-    "objectID": "formacion_post/2024/grupo_R_Malaga_2024-11-27.html",
-    "href": "formacion_post/2024/grupo_R_Malaga_2024-11-27.html",
-    "title": "Grupo R Málaga retoma sus actividades!",
-    "section": "",
-    "text": "El grupo R de Málaga retoma su actividad de charlas, talleres, conferencias, etc. en diciembre.\nCon sus propias palabras:\nComenzamos con dos cosas importantes\n- cuenta en Linkedin - https://www.linkedin.com/in/rmalaga-grupo-de-usuarios-de-r-69492b33a/\n- cuenta en Bluesky - seguidnos por favor https://bsky.app/profile/rmalaga.bsky.social"
-  },
-  {
-    "objectID": "formacion_post/2024/Master_UNED_2024-11-29.html",
-    "href": "formacion_post/2024/Master_UNED_2024-11-29.html",
-    "title": "Master BigData y Data Science UNED",
-    "section": "",
-    "text": "La Facultad de Economía de UNED, patrocinador desde hace muchos años del grupo R-madRid, ha lanzado la octava edición (2025) del “Máster en BigData y Data Science aplicado a la Economía y Dirección de Empresas”. Un programa que no solo es modular, sino que también te brinda la comodidad de ser totalmente online.\n¿Lo mejor de todo? Solo por ser socio R-hispano, ¡tienes acceso a un descuento exclusivo! Descubre todos los detalles y empieza tu viaje hacia la excelencia en el mundo del Big Data y Data Science aquí: https://www.masterbigdataonline.com/index.php\n¡No dejes pasar esta oportunidad!"
-  },
-  {
-    "objectID": "formacion_post/2024/UAM_Estadistica_Aplicada_con_R.html",
-    "href": "formacion_post/2024/UAM_Estadistica_Aplicada_con_R.html",
-    "title": "Estadística Aplicada con R",
-    "section": "",
-    "text": "Jesús Herranz, ilustre eRReRo, nos envía la siguiente convocatoria de cursos:\nLa Facultad de Ciencias de la Universidad Autónoma de Madrid (UAM), en colaboración con los Departamentos de Bioestadística de GEICAM y del Instituto IMDEA Alimentación, organiza la 6º Edición del programa de formación continua en “Estadística Aplicada con R” que se va a impartir en Madrid en 2025 de forma presencial.\nEl programa está compuesto por 10 módulos que pueden ser cursados de forma independiente. A destacar que este año hemos incorporado 2 nuevos módulos, “Análisis de Datos Funcionales con R” y “Análisis Estadístico de Redes con R”, con la intención de ampliar nuestra oferta formativa; y por otro lado, el contenido de todos los demás módulos ha sido actualizado, desde la anterior edición.\nMódulos y Fechas 2025\n1. Introducción a R (Opción A) : 24, 25, 26 Marzo\n1. Introducción a R (Opción B) : 31 Marzo, 1, 2 Abril\n2. Visualización Interactiva de Datos con el paquete Shiny: 8, 9 Abril\n3. Métodos de Regresión y Análisis Multivariante con R : 22, 23, 24 Abril\n4. Métodos de Regresión Avanzados Investigación en Ciencias Naturales con R : 6, 7, 8 Mayo\n5. Estadística Aplicada a la Investigación Biomédica con R : 19, 20, 21 Mayo\n6. Modelos Mixtos con R : 27, 28, 29 Mayo\n7. Machine Learning con R y tidymodels : 2, 3, 4, 5, 6 Junio\n8. Deep Learning con R : 9, 10, 11 Junio\n9. Análisis de Datos Funcionales con R : 17, 18 Junio\n10. Análisis Estadístico de Redes con R : 23, 24 Junio\nTodos los módulos se impartirán en la Facultad de Ciencias de la UAM.\nSi quieres obtener más información, lo puedes hacer en la siguiente página, donde también podrás formalizar la matrícula: https://tinyurl.com/4r9972tx\nSi deseas tener un PDF con el temario detallado, lo puedes obtener dentro de la página anterior o directamente en este link: https://tinyurl.com/yey89bma"
-  },
-  {
-    "objectID": "formacion_post/2024/Concurso_viz_Asturias_2025-02-27.html",
-    "href": "formacion_post/2024/Concurso_viz_Asturias_2025-02-27.html",
-    "title": "Concurso Visualización R Asturias",
-    "section": "",
-    "text": "El grupo local R de Asturias (https://twitter.com/grupoRasturias) ha lanzado un reto de visualización con R, en realidad un concurso, ¡la 4ª edición!. Extraído de su web:\nThe price amount is three hundred euros (300 €) for the first prize and one hundred euros (100 €) for the second prize.\nLa visualización y en general el proceso se debe hacer con R y con una tabla de datos concreta: school database del paquete collegeScorecard .\nAquí podéis encontrar todas las reglas para participar en el concurso. IMPORTANTE: SE DEBE ENTREGAR LA ENTRADA EN CONCURSO DURANTE MARZO 2025, el concurso se fallará en Abril 2025:\nhttps://github.com/grupoRasturias/dataviz-contest-2025/blob/main/bases_es.md\nAnimamos a la comunidad a participar en este interesantísimo reto."
-  },
-  {
-    "objectID": "formacion_post/2025/Concurso_viz_Asturias_2025-02-27.html",
-    "href": "formacion_post/2025/Concurso_viz_Asturias_2025-02-27.html",
-    "title": "Concurso Visualización R Asturias",
-    "section": "",
-    "text": "El grupo local R de Asturias (https://twitter.com/grupoRasturias) ha lanzado un reto de visualización con R, en realidad un concurso, ¡la 4ª edición!. Extraído de su web:\nThe price amount is three hundred euros (300 €) for the first prize and one hundred euros (100 €) for the second prize.\nLa visualización y en general el proceso se debe hacer con R y con una tabla de datos concreta: school database del paquete collegeScorecard .\nAquí podéis encontrar todas las reglas para participar en el concurso. IMPORTANTE: SE DEBE ENTREGAR LA ENTRADA EN CONCURSO DURANTE MARZO 2025, el concurso se fallará en Abril 2025:\nhttps://github.com/grupoRasturias/dataviz-contest-2025/blob/main/bases_es.md\nAnimamos a la comunidad a participar en este interesantísimo reto."
-  },
-  {
-    "objectID": "formacion_post/2025/Geospatialworld_2025-02-28.html",
-    "href": "formacion_post/2025/Geospatialworld_2025-02-28.html",
-    "title": "Geospatialworld este año es en Madrid",
-    "section": "",
-    "text": "Para los que os dedicáis al mundo de visualización o análisis geográfico, resulta interesante que este congreso tan especializado se desarrolle este año (22-25 de abril) en Madrid:\nhttps://geospatialworld.net/gwf/2025/index.php\nEl programa técnico (que incluye ciencia de datos) todavía no está publicado, pero se podrá encontrar aquí:\nhttps://geospatialworld.net/gwf/2025/index.php"
-  },
-  {
-    "objectID": "blog/IA_en_R.html",
-    "href": "blog/IA_en_R.html",
-    "title": "IA en R",
-    "section": "",
-    "text": "Chris Brownlie publica todas las semanas en Linkedin su This Week in R\nHace poco contaba sobre cosas de IA en R, y compartía enlace a un libro escrito en Quarto (cómo no) llamado Large Language Model tools for R.\nTiene buena pinta y en la sección de R packages pódeis encontrar auténticas joyas como ellmer, mall, gander, ollamar, gemini.R o ragnar."
+    "text": "Link"
   },
   {
     "objectID": "blog/R_for_the_rest_of_us.html",
@@ -288,25 +304,11 @@
     "text": "Hoy quiero dar publicidad a un canal de youtube y podcast muy interesante. Se llama R for the Rest of Us.\nSu fundador, David Keyes charla con gente muy diversa sobre cosas que se pueden hacer con R.\nAlgunos episodios\n\nAutomation R Workflows with IA. Charla con Simon P. Couch ingeniero en Posit creador del paquete gander\nA step-by-step guide to parameterized reporting in R using Quarto\nWill Landau on Using {targets} to Manage Reproducible Analysis Pipelines in R\n\nY muchos más. Hay muchas joyas sorprendentes en este canal."
   },
   {
-    "objectID": "blog/Gran_tutorial_data_table_en_R_madRid.html",
-    "href": "blog/Gran_tutorial_data_table_en_R_madRid.html",
-    "title": "Gran tutorial data table en R MadRid y avisos sobre financiación para expandir el ecosistema data.table",
+    "objectID": "blog/Ejemplo_webr.html",
+    "href": "blog/Ejemplo_webr.html",
+    "title": "Ejemplo webr",
     "section": "",
-    "text": "El pasado jueves 27 Toby Dylan Hocking (https://github.com/tdhock) impartió un completo tutorial sobre data.table en el grupo R madRid. Podéis ver la presentación completa aquí:\nhttps://player.vimeo.com/video/1061999204?h=46773e71e3\nY la presentación en el área del grupo local:\nhttps://madrid.r-es.org/\nY queremos resaltar dos interesantes informaciones que compartió Toby:\n\nEl ecosistema data.table recibió una financiación de la National Science Foundation para expandirlo y en concreto proporciona 20 becas para traducción, de US$500 cada una, para entre otras cosas (del original inglés que nos presentó):\n\nmake documentation and messages more accessible\nTranslate errors/warnings/messages (potools package can help)\nTranslate most important vignettes (intro, import, reshape)\nTranslate other documentation (cheat sheets, slides, etc)\nPriority: Portuguese, Spanish, Chinese, French, Russian, Arabic, Hindi\nCall for proposals: https://rdatatable-community.github.io/The-Raft/posts/2023-10-17-translation_announcement-toby_hocking/\n\nAdemás proporciona ocho becas de viaje de US$2700 cada una para (igualmente tomado de su presentación):\n\nCandidates should give a talk about data.table at a conference with a relevant audience (potential data.table users or contributors)\nExample: useR! 8-10 Aug 2025, Durham, NC, USA.\nCall for proposals: https://rdatatable-community.github.io/The-Raft/posts/2023-11-01-travel_grant_announcement-community_team/\n\n\nEsperamos que esta información sea de vuestro interés y … en fin, ahí tenéis los enlaces para hacer las propuestas!"
-  },
-  {
-    "objectID": "jornadas_post/Jornadas_R_valencia_2025.html",
-    "href": "jornadas_post/Jornadas_R_valencia_2025.html",
-    "title": "IV Congreso de R y XV Jornadas de usuarios de R 5-7 Noviembre 2025",
-    "section": "",
-    "text": "Nos vamos a Valencia del 5 al 7 de Noviembre de 2025. El año pasado en las jornadas de Sevilla nuestros amigos de Valencia se ofrecieron a hacer las jornadas de 2025, a pesar de la situación por la que se estaba pasando por lo de la DANA.\nPara todos los que amamos R en particular y el análisis de datos en general será un inmenso placer estar allí en Noviembre.\nInscripciones y envío de abstracts. (recuerda que debes ser socio R-hispano para disponer del precio reducido):\n\nXV Jornadas,\n\nSi no eres socio R-hispano, ¡es facilísimo! Simplemente rellena este formulario:\nhttps://docs.google.com/forms/d/1qq2l2we1JvVFjLAKmvqz3CuzQIzouKLU2-h5ekArqJE/edit\nEsperamos veros en Valencia."
-  },
-  {
-    "objectID": "blog/Large_language_models_for_R.html",
-    "href": "blog/Large_language_models_for_R.html",
-    "title": "Large Language Models tools for R",
-    "section": "",
-    "text": "Buenas. En R tenemos un rico ecosistema para tratar con modelo de lenguaje. Luis D. Verde Arregoitia ha hecho un recopilatorio muy interesante en un pequeño libro online.\nLarge Language Models tools for R\nEn el libro hace un repaso por muchas de las herramientas disponibles. Un indispensable si quieres utilizar IA generativa.\n\n\n\nlogos"
+    "text": "Hay nueva tecnología, usar R dentro de la web. Dale a Run Code"
   },
   {
     "objectID": "doc_comunidad/politica-privacidad.html",
@@ -323,38 +325,17 @@
     "text": "En www.r-es.org nos comprometemos a proteger su privacidad. Este documento describe cómo recopilamos, utilizamos y protegemos sus datos personales cuando visita e interactúa con nuestro sitio web. También detalla el uso de cookies funcionales y registros web necesarios para el correcto funcionamiento de nuestros servicios.\n\n\nRecopilamos ciertos datos personales mediante registros web, como direcciones IP, información del navegador e identificadores de dispositivos. Estos datos se utilizan únicamente para analizar el rendimiento del sitio, resolver incidencias técnicas y garantizar la seguridad del sistema. No utilizamos esta información para identificar a usuarios individuales, salvo que sea legalmente requerido o necesario para proteger nuestros derechos o los de terceros.\n\n\n\nUtilizamos cookies funcionales estrictamente necesarias para prestar los servicios solicitados, como recordar preferencias, mantener sesiones activas y permitir el inicio de sesión seguro. Estas cookies no recopilan información personal identificable y se eliminan al cerrar el navegador.\n\n\n\nLos registros web nos permiten analizar el uso del sitio, detectar errores y vigilar la seguridad. Esta información se emplea exclusivamente con fines técnicos y de mejora del servicio, y se conserva solo durante el tiempo necesario.\n\n\n\nAdoptamos medidas técnicas y organizativas para proteger sus datos personales. El acceso a los registros está restringido al personal autorizado y almacenado de forma segura. La conservación de estos datos es limitada al tiempo estrictamente necesario para los fines indicados.\n\n\n\nPodemos colaborar con proveedores externos de confianza que nos asisten en el análisis del sitio o en la detección de incidentes de seguridad. Garantizamos que dichos proveedores cumplen con las normativas de protección de datos aplicables y mantienen la confidencialidad y seguridad de la información.\n\n\n\nUsted tiene derecho a acceder, rectificar o solicitar la eliminación de sus datos personales recogidos a través de registros web. Si desea ejercer sus derechos o tiene alguna consulta sobre nuestra gestión de datos, puede contactarnos usando los medios indicados más abajo.\n\n\n\nPodemos actualizar esta Política de Privacidad para reflejar cambios en la legislación o en nuestras prácticas. Le recomendamos revisar periódicamente esta sección para mantenerse informado.\n\n\n\nPara cualquier duda relacionada con esta Política de Privacidad o nuestras prácticas de protección de datos, puede escribirnos a:\n📧 info@r-es.org"
   },
   {
-    "objectID": "formacion_post/2025/Microcredencial_R_USAL_2025-05-15.html",
-    "href": "formacion_post/2025/Microcredencial_R_USAL_2025-05-15.html",
-    "title": "Microcredencial Universitaria en Programación en R USAL",
+    "objectID": "grupos-locales.html",
+    "href": "grupos-locales.html",
+    "title": "Grupos locales",
     "section": "",
-    "text": "La Universidad de Salamanca organiza un curso online de programación y análisis de datos con R. El objetivo de este curso es que el alumnado aprenda a utilizar R para realizar el análisis de sus datos.\nComenzará desde cero y no es necesario tener conocimientos previos de programación ni de estadística.\nEl curso está reconocido como una Microcredencial Universitaria (Ley Orgánica del Sistema Universitario) y se impartirá online.\n\nFechas: 2 junio de 2025 - 30 de junio de 2025\nAcreditaciones: 3 créditos ECTS\nHoras lectivas: 30 horas de teleconferencias síncronas.\nMaterial: Temas desarrollados, código con ejemplos, vídeos resumen.\nPrecio: 200€ (Dirigido a personas entre 25 y 64 años)\n\nInformación adicional e inscripciones en: https://cursoRonline.usal.es"
+    "text": "La Comunidad R Hispano quiere apoyar las reuniones de grupos locales de usuarios de R en España. Por el momento, existen los siguientes:"
   },
   {
-    "objectID": "formacion_post/2025/master_uclm.html",
-    "href": "formacion_post/2025/master_uclm.html",
-    "title": "Máster en Data Science & Business Analytics (con R software)",
-    "section": "",
-    "text": "La Universidad de Castilla-La Mancha: https://blog.uclm.es/tp-mbsba/, vuelve a impartir el Máster en Data Science & Business Analytics (con R software).\nLos SOCIOS de R-Hispano tenemos una bonificación del 10% sobre el precio de matrícula.\n\n📶Enseñanza on-line 100%.\n📕 Manual elaborado por el 90% del profesorado del máster. Pincha en el enlace y accede a él directamente: Fundamentos de ciencia de datos con R\n🧪⛹️‍♂️👩‍⚕️💉👩‍💻🏀🏭 Masterclasses impartidas por profesionales de reconocido prestigio. 💶Formación FUNDAE.\n💰10% de bonificación sobre el precio de matrícula si te matriculas antes del 31-de julio-2025.\n📈Aprendizaje y uso intensivo de R para Data Science y Business Analytics.\n👩‍🎓Posibilidad de obtención de títulos de Experto y Máster convalidando créditos.\n📐Cursos de Formación Avanzada Universitaria (CUFAs) si no dispones de título universitario.\n\n👩‍🏫 Inscríbete en el máster en Data Science & Business Analytics (con R software) de la Universidad de Castilla-La Mancha: https://blog.uclm.es/tp-mbsba/"
-  },
-  {
-    "objectID": "formacion_post/2026/master_uclm.html",
-    "href": "formacion_post/2026/master_uclm.html",
-    "title": "Cursos para aprender R",
-    "section": "",
-    "text": "En la última reunión del grupo R-madRid (¡celebramos nuestra reunión número 100!) hubo una pregunta de un/a asistente sobre recursos para aprender R.\nRecordamos que nuestra asociación fue requerida por datos.gob.es allá por 2021 para proporcionar un listado de recursos formativos contrastados, especialmente disponibles online, de nuestro entorno de análisis preferido. Sigue disponible aquí, y dicen que está actualizado en 2024:\nhttps://datos.gob.es/es/noticias/cursos-para-aprender-mas-sobre-r\nSin embargo hemos comprobado que algunos de ellos no están disponibles, pero sobre todo que probablemente no añade otros recursos que hayan aparecido más recientemente.\nPor tanto, esta entrada solicita información a todos en R-hispano:\n¿Qué recursos -preferiblemente accesibles online, y en castellano- son especialmente recomendables?\nAsimismo, opiniones sobre los recursos listados -si alguno/a los habéis consultado-, tanto positivas como negativas, para que con todas estas informaciones preparemos un listado actualizado que podemos publicar por aquí (llegado el caso incluso comunicarlo a datos.gob.es para que actualicen esa página).\nPor favor escribid al buzón de correo electrónico formacion@r-es.org"
-  },
-  {
-    "objectID": "formacion_post/2026/formacion_R_2026.html",
-    "href": "formacion_post/2026/formacion_R_2026.html",
-    "title": "Cursos para aprender R",
-    "section": "",
-    "text": "En la última reunión del grupo R-madRid (¡celebramos nuestra reunión número 100!) hubo una pregunta de un/a asistente sobre recursos para aprender R.\nRecordamos que nuestra asociación fue requerida por datos.gob.es allá por 2021 para proporcionar un listado de recursos formativos contrastados, especialmente disponibles online, de nuestro entorno de análisis preferido. Sigue disponible aquí, y dicen que está actualizado en 2024:\nhttps://datos.gob.es/es/noticias/cursos-para-aprender-mas-sobre-r\nSin embargo hemos comprobado que algunos de ellos no están disponibles, pero sobre todo que probablemente no añade otros recursos que hayan aparecido más recientemente.\nPor tanto, esta entrada solicita información a todos en R-hispano:\n¿Qué recursos -preferiblemente accesibles online, y en castellano- son especialmente recomendables?\nAsimismo, opiniones sobre los recursos listados -si alguno/a los habéis consultado-, tanto positivas como negativas, para que con todas estas informaciones preparemos un listado actualizado que podemos publicar por aquí (llegado el caso incluso comunicarlo a datos.gob.es para que actualicen esa página).\nPor favor escribid al buzón de correo electrónico formacion@r-es.org"
-  },
-  {
-    "objectID": "formacion_post/2026/curso_estadistica_aplicada_con_R.html",
-    "href": "formacion_post/2026/curso_estadistica_aplicada_con_R.html",
-    "title": "Cursos estadística aplicada con R. UAM (7ª Edición)",
-    "section": "",
-    "text": "¡¡ Nuevo curso de estadística con R!!\nLa Facultad de Ciencias de la Universidad Autónoma de Madrid (UAM), en colaboración con el Departamento de Bioestadística de GEICAM y la Fundación FUNDAE, organiza la 7º Edición del programa de formación continua en “Estadística Aplicada con R” que se va a impartir en Madrid en 2026 de forma presencial. El programa está compuesto por 8 módulos que pueden ser cursados de forma independiente. A destacar que este año hemos incorporado 2 nuevos módulos, “Introducción práctica a la Estadística Bayesiana con R” y “Agentes de IA para Docencia e Investigación en R”, con la intención de ampliar nuestra oferta formativa; y por otro lado, el contenido de todos los demás módulos ha sido actualizado, desde la anterior edición.\nMódulos y Fechas 2026\n\nIntroducción a R (Opción A) : 7, 8, 9 Abril\n\nIntroducción a R (Opción B) : 14, 15, 16 Abril\nVisualización Interactiva de Datos con el paquete Shiny : 21, 22 Abril\nAgentes de IA para Docencia e Investigación en R: 23, 24 Abril\nMétodos de Regresión y Análisis Multivariante con R : 27, 28, 29, 30 Abril\nEstadística Aplicada a la Investigación Biomédica con R : 6,7, 8 Mayo\nIntroducción práctica a la Estadística Bayesiana con R: 12, 13, 14 Mayo\nMachine Learning con R y tidymodels : 18, 19, 20, 21, 22 Mayo\nAnálisis de Datos Funcionales con R : 26, 27, 28 Mayo\n\nTodos los módulos se impartirán en la Facultad de Ciencias de la UAM. Si quieres obtener más información, lo puedes hacer en la siguiente página, donde también podrás formalizar la matrícula: https://bit.ly/4rovAY1\nSi deseas tener un PDF con el temario detallado, lo puedes obtener dentro de la página anterior o directamente en este link: https://bit.ly/3Oll9GV"
+    "objectID": "grupos-locales.html#grupos-locales",
+    "href": "grupos-locales.html#grupos-locales",
+    "title": "Grupos locales",
+    "section": "Grupos locales",
+    "text": "Grupos locales\n\nAlmería (blog, twitter)\nAsturias (twitter)\nBarcelona (blog, meetup)\nCanarias (blog, twitter\nCastilla-la-Mancha (R Quixote) (twitter)\nCórdoba (twitter)\nGalicia (portal, twitter)\nMálaga (blog, twitter)\nMadrid (blog, meetup)\nMurcia (twitter)\nSalamanca (portal)\nSevilla (blog, meetup,twitter)\nValencia (blog, twitter, slideshare)\n\nSi conoces o quieres formar otro grupo y darlo a conocer en este página, ponte en contacto con nosotros."
   }
 ]
