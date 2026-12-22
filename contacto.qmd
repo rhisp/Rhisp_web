@@ -2,10 +2,19 @@
 title: "Contacto"
 ---
 
-Para cuestiones genéricas sobre esta página, puedes escribir a edicion\@r-es.org, aunque si la pregunta se refiere a formación o empleo, puedes hacerlo a las direcciones de correo específicas formacion\@r-es.org y empleo\@r-es.org.
+Para cuestiones genéricas sobre esta página, puedes escribir a [edicion (arroba) r-es.org]{.correo data-usuario="edicion"}, aunque si la pregunta se refiere a formación o empleo, puedes hacerlo a las direcciones de correo específicas [formacion (arroba) r-es.org]{.correo data-usuario="formacion"} y [empleo (arroba) r-es.org]{.correo data-usuario="empleo"}.
 
 Si quieres asociarte a la Comunidad R Hispano, puedes hacerlo rellenando este [formulario](https://docs.google.com/forms/d/1qq2l2we1JvVFjLAKmvqz3CuzQIzouKLU2-h5ekArqJE/edit)
 
-Para otras cuestiones, puedes contactar con alguno de los cargos electos de la Comunidad R Hispano: presidente\@r-es.org, vicepresidente\@r-es.org, tesorero\@r-es.org o secretario\@r-es.org.
+Para otras cuestiones, puedes contactar con alguno de los cargos electos de la Comunidad R Hispano: [presidente (arroba) r-es.org]{.correo data-usuario="presidente"}, [vicepresidente (arroba) r-es.org]{.correo data-usuario="vicepresidente"}, [tesorero (arroba) r-es.org]{.correo data-usuario="tesorero"} o [secretario (arroba) r-es.org]{.correo data-usuario="secretario"}.
 
 [política de privacidad](doc_comunidad/politica-privacidad.html)
+
+<script>
+// Los correos se ensamblan en el navegador para evitar spambots
+var dominio = "r-es.org";
+document.querySelectorAll(".correo[data-usuario]").forEach(function(el) {
+  var correo = el.dataset.usuario + "@" + dominio;
+  el.innerHTML = '<a href="mailto:' + correo + '">' + correo + "</a>";
+});
+</script>

@@ -210,10 +210,18 @@ cookieconsent.run({
 </header>
 
 
-<p>Para cuestiones genéricas sobre esta página, puedes escribir a edicion@r-es.org, aunque si la pregunta se refiere a formación o empleo, puedes hacerlo a las direcciones de correo específicas formacion@r-es.org y empleo@r-es.org.</p>
+<p>Para cuestiones genéricas sobre esta página, puedes escribir a <span class="correo" data-usuario="edicion">edicion (arroba) r-es.org</span>, aunque si la pregunta se refiere a formación o empleo, puedes hacerlo a las direcciones de correo específicas <span class="correo" data-usuario="formacion">formacion (arroba) r-es.org</span> y <span class="correo" data-usuario="empleo">empleo (arroba) r-es.org</span>.</p>
 <p>Si quieres asociarte a la Comunidad R Hispano, puedes hacerlo rellenando este <a href="https://docs.google.com/forms/d/1qq2l2we1JvVFjLAKmvqz3CuzQIzouKLU2-h5ekArqJE/edit">formulario</a></p>
-<p>Para otras cuestiones, puedes contactar con alguno de los cargos electos de la Comunidad R Hispano: presidente@r-es.org, vicepresidente@r-es.org, tesorero@r-es.org o secretario@r-es.org.</p>
+<p>Para otras cuestiones, puedes contactar con alguno de los cargos electos de la Comunidad R Hispano: <span class="correo" data-usuario="presidente">presidente (arroba) r-es.org</span>, <span class="correo" data-usuario="vicepresidente">vicepresidente (arroba) r-es.org</span>, <span class="correo" data-usuario="tesorero">tesorero (arroba) r-es.org</span> o <span class="correo" data-usuario="secretario">secretario (arroba) r-es.org</span>.</p>
 <p><a href="doc_comunidad/politica-privacidad.html">política de privacidad</a></p>
+<script>
+// Los correos se ensamblan en el navegador para evitar spambots
+var dominio = "r-es.org";
+document.querySelectorAll(".correo[data-usuario]").forEach(function(el) {
+  var correo = el.dataset.usuario + "@" + dominio;
+  el.innerHTML = '<a href="mailto:' + correo + '">' + correo + "</a>";
+});
+</script>
 
 
 
