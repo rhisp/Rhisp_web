@@ -1,0 +1,72 @@
+---
+title: "Cambios en el programa de R User Groups del R Consortium para 2027"
+date: '2026-12-22'
+date-modified: last-modified
+categories:
+  - "2026"
+  - R
+  - Comunidad
+  - R User Groups
+image: ../../images/RConsortium_Horizontal_Pantone.png
+execute:
+  message: false
+  warning: false
+echo: false
+---
+
+El R Consortium abandona Meetup como plataforma y pasa a utilizar Open Community Groups (OCG). También hay cambios importantes en la financiación y en los requisitos para formar parte del programa.
+
+## Fechas importantes
+
+- **Antes del 31 de diciembre de 2026.** Recomiendan unirse a la [R Consortium Global Community](https://ocgroups.dev/r-consortium/group/ygh6ae3) en OCG, compartir ese enlace con los miembros actuales de Meetup y comunicar el interés en migrar el grupo.
+- **31 de diciembre de 2026.** Finaliza el patrocinio de Meetup Pro por parte del R Consortium, según la comunicación recibida.
+- **Enero de 2027.** Comienza el proceso de incorporación de organizadores y grupos locales a la nueva plataforma.
+
+No es obligatorio completar la migración antes del 31 de diciembre. Se podrá realizar durante 2027.
+
+## Cambios en la financiación
+
+- Se deja de financiar Meetup Pro. Los grupos que quieran seguir utilizando Meetup tendrán que asumir el coste de su propia suscripción.
+- Desaparecen las nuevas subvenciones económicas directas (*cash grants*) de este programa.
+- Se proporciona alojamiento de las páginas de los grupos locales en la nueva plataforma.
+- Se ofrece apoyo a los organizadores, recursos formativos, plantillas para eventos y colaboración entre comunidades.
+- Las ayudas económicas ya concedidas deberán consultarse individualmente con el R Consortium.
+
+## Nuevos requisitos para los grupos locales
+
+- Organizar o coorganizar al menos una actividad por trimestre.
+- Realizar al menos dos actividades anuales orientadas a facilitar contribuciones al proyecto R.
+- Enviar un breve informe trimestral de actividad.
+- Mantener actualizada la página del grupo en OCG.
+- Mantener actualizados los datos de contacto de los organizadores.
+- Cumplir el código de conducta del R Consortium.
+- Mantener R como temática principal del grupo.
+
+Se admiten actividades presenciales, híbridas y online. No se exige un número mínimo de asistentes y se contemplan pausas temporales previa consulta con el coordinador del programa.
+
+## Enlaces oficiales
+
+- Programa actualizado, requisitos de participación y cambios en la financiación: <https://r-consortium.org/all-projects/rugsprogram.html>
+- Comunidad global del R Consortium en OCG: <https://ocgroups.dev/r-consortium/group/ygh6ae3>
+- Código de conducta: <https://r-consortium.org/codeofconduct.html>
+- Formas de contribuir al proyecto R: <https://contributor.r-project.org/>
+
+## Cómo solicitar la migración o dar de alta un grupo
+
+Enviar un correo a [operations\@r-consortium.org](mailto:operations@r-consortium.org){.email} indicando:
+
+- Nombre del grupo.
+- Localización o enfoque online.
+- URL actual de Meetup, si dispone de ella.
+- Nombre y correo electrónico del organizador principal.
+- Organizador suplente, si lo hubiera.
+
+El R Consortium contactará posteriormente con los organizadores para gestionar la incorporación.
+
+## Importante
+
+Los miembros actuales de Meetup y las inscripciones a eventos no tienen garantizada la transferencia automática. Los miembros deberán unirse al nuevo grupo en OCG y volver a inscribirse en los eventos. Conviene aprovechar estos días para informar a los miembros de los grupos actuales.
+
+Asimismo, registrarse individualmente en la comunidad global de OCG no implica que se haya registrado el grupo local.
+
+Las fechas indicadas proceden de la comunicación recibida por el grupo de Madrid. En la web oficial recomiendan confirmar con el R Consortium la fecha de finalización del patrocinio de cada grupo.

@@ -2,6 +2,7 @@
   {
     "listing": "/blog.html",
     "items": [
+      "/blog/R_consortium_rugs_2027.html",
       "/blog/Large_language_models_for_R.html",
       "/blog/Gran_tutorial_data_table_en_R_madRid.html",
       "/blog/R_for_the_rest_of_us.html",
@@ -10,41 +11,9 @@
     ]
   },
   {
-    "listing": "/formacion_post.html",
-    "items": [
-      "/formacion_post/2026/curso_estadistica_aplicada_con_R.html",
-      "/formacion_post/2026/formacion_R_2026.html",
-      "/formacion_post/2025/master_uclm.html",
-      "/formacion_post/2025/Microcredencial_R_USAL_2025-05-15.html",
-      "/formacion_post/2025/Geospatialworld_2025-02-28.html",
-      "/formacion_post/2025/Concurso_viz_Asturias_2025-02-27.html",
-      "/formacion_post/2024/UAM_Estadistica_Aplicada_con_R.html",
-      "/formacion_post/2024/Master_UNED_2024-11-29.html",
-      "/formacion_post/2024/grupo_R_Malaga_2024-11-27.html",
-      "/formacion_post/2024/2024-06-26.html",
-      "/formacion_post/2023/septiembre_2023_16.html",
-      "/formacion_post/2023/septiembre_2023_13.html"
-    ]
-  },
-  {
-    "listing": "/Empleo_post.html",
-    "items": [
-      "/empleo_post/2024/empleo_BSC.html",
-      "/empleo_post/2024/empleo_40db.html",
-      "/empleo_post/2023/convocatorio_contrato_urjc.html"
-    ]
-  },
-  {
-    "listing": "/Jornadas_post.html",
-    "items": [
-      "/jornadas_post/Jornadas_R_valencia_2025.html",
-      "/jornadas_post/Jornadas_R_sevilla.html",
-      "/jornadas_post/Jornadas_R_Barcelona.html"
-    ]
-  },
-  {
     "listing": "/index.html",
     "items": [
+      "/blog/R_consortium_rugs_2027.html",
       "/formacion_post/2026/curso_estadistica_aplicada_con_R.html",
       "/formacion_post/2026/formacion_R_2026.html",
       "/formacion_post/2025/master_uclm.html",
@@ -68,6 +37,39 @@
       "/formacion_post/2023/septiembre_2023_16.html",
       "/formacion_post/2023/septiembre_2023_13.html",
       "/jornadas_post/Jornadas_R_Barcelona.html"
+    ]
+  },
+  {
+    "listing": "/Jornadas_post.html",
+    "items": [
+      "/jornadas_post/Jornadas_R_valencia_2025.html",
+      "/jornadas_post/Jornadas_R_sevilla.html",
+      "/jornadas_post/Jornadas_R_Barcelona.html"
+    ]
+  },
+  {
+    "listing": "/Empleo_post.html",
+    "items": [
+      "/empleo_post/2024/empleo_BSC.html",
+      "/empleo_post/2024/empleo_40db.html",
+      "/empleo_post/2023/convocatorio_contrato_urjc.html"
+    ]
+  },
+  {
+    "listing": "/formacion_post.html",
+    "items": [
+      "/formacion_post/2026/curso_estadistica_aplicada_con_R.html",
+      "/formacion_post/2026/formacion_R_2026.html",
+      "/formacion_post/2025/master_uclm.html",
+      "/formacion_post/2025/Microcredencial_R_USAL_2025-05-15.html",
+      "/formacion_post/2025/Geospatialworld_2025-02-28.html",
+      "/formacion_post/2025/Concurso_viz_Asturias_2025-02-27.html",
+      "/formacion_post/2024/UAM_Estadistica_Aplicada_con_R.html",
+      "/formacion_post/2024/Master_UNED_2024-11-29.html",
+      "/formacion_post/2024/grupo_R_Malaga_2024-11-27.html",
+      "/formacion_post/2024/2024-06-26.html",
+      "/formacion_post/2023/septiembre_2023_16.html",
+      "/formacion_post/2023/septiembre_2023_13.html"
     ]
   }
 ]

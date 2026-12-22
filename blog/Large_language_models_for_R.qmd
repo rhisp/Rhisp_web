@@ -27,12 +27,10 @@ knitr:
 image: llm_logos_varios.png
 ---
 
-
-Buenas.  En R tenemos un rico ecosistema para tratar con modelo de lenguaje. Luis D. Verde Arregoitia ha hecho un recopilatorio muy interesante en  un pequeño libro online. 
+Buenas. En R tenemos un rico ecosistema para tratar con modelo de lenguaje. Luis D. Verde Arregoitia ha hecho un recopilatorio muy interesante en un pequeño libro online.
 
 [Large Language Models tools for R](https://luisdva.github.io/llmsr-book/)
 
-En el libro hace un repaso por muchas de las herramientas disponibles. Un indispensable si quieres utilizar IA generativa. 
+En el libro hace un repaso por muchas de las herramientas disponibles. Un indispensable si quieres utilizar IA generativa.
 
 ![logos](llm_logos_varios.png)
-
