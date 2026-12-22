@@ -318,13 +318,6 @@
     "text": "Cambios en la financiación\n\nSe deja de financiar Meetup Pro. Los grupos que quieran seguir utilizando Meetup tendrán que asumir el coste de su propia suscripción.\nDesaparecen las nuevas subvenciones económicas directas (cash grants) de este programa.\nSe proporciona alojamiento de las páginas de los grupos locales en la nueva plataforma.\nSe ofrece apoyo a los organizadores, recursos formativos, plantillas para eventos y colaboración entre comunidades.\nLas ayudas económicas ya concedidas deberán consultarse individualmente con el R Consortium."
   },
   {
-    "objectID": "blog/R_consortium_rugs_2027.html#nuevos-requisitos-para-los-grupos-locales",
-    "href": "blog/R_consortium_rugs_2027.html#nuevos-requisitos-para-los-grupos-locales",
-    "title": "Cambios en el programa de R User Groups del R Consortium para 2027",
-    "section": "Nuevos requisitos para los grupos locales",
-    "text": "Nuevos requisitos para los grupos locales\n\nOrganizar o coorganizar al menos una actividad por trimestre.\nRealizar al menos dos actividades anuales orientadas a facilitar contribuciones al proyecto R.\nEnviar un breve informe trimestral de actividad.\nMantener actualizada la página del grupo en OCG.\nMantener actualizados los datos de contacto de los organizadores.\nCumplir el código de conducta del R Consortium.\nMantener R como temática principal del grupo.\n\nSe admiten actividades presenciales, híbridas y online. No se exige un número mínimo de asistentes y se contemplan pausas temporales previa consulta con el coordinador del programa."
-  },
-  {
     "objectID": "blog/R_consortium_rugs_2027.html#enlaces-oficiales",
     "href": "blog/R_consortium_rugs_2027.html#enlaces-oficiales",
     "title": "Cambios en el programa de R User Groups del R Consortium para 2027",
@@ -386,5 +379,12 @@
     "title": "Grupos locales",
     "section": "Grupos locales",
     "text": "Grupos locales\n\nAlmería (blog, twitter)\nAsturias (twitter)\nBarcelona (blog, meetup)\nCanarias (blog, twitter\nCastilla-la-Mancha (R Quixote) (twitter)\nCórdoba (twitter)\nGalicia (portal, twitter)\nMálaga (blog, twitter)\nMadrid (blog, meetup)\nMurcia (twitter)\nSalamanca (portal)\nSevilla (blog, meetup,twitter)\nValencia (blog, twitter, slideshare)\n\nSi conoces o quieres formar otro grupo y darlo a conocer en este página, ponte en contacto con nosotros."
+  },
+  {
+    "objectID": "blog/R_consortium_rugs_2027.html#requisitos-de-participación-para-los-grupos-locales",
+    "href": "blog/R_consortium_rugs_2027.html#requisitos-de-participación-para-los-grupos-locales",
+    "title": "Cambios en el programa de R User Groups del R Consortium para 2027",
+    "section": "Requisitos de participación para los grupos locales",
+    "text": "Requisitos de participación para los grupos locales\n\nOrganizar o coorganizar al menos una actividad por trimestre.\nRealizar al menos dos actividades anuales orientadas a facilitar contribuciones al proyecto R.\nEnviar un breve informe trimestral de actividad.\nMantener actualizada la página del grupo en OCG.\nMantener actualizados los datos de contacto de los organizadores.\nCumplir el código de conducta del R Consortium.\nMantener R como una de las temáticas principales del grupo.\n\nSe admiten actividades presenciales, híbridas y online. No se exige un número mínimo de asistentes y se contemplan pausas temporales previa consulta con el coordinador del programa."
   }
 ]
