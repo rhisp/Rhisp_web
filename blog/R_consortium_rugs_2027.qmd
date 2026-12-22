@@ -14,7 +14,7 @@ execute:
 echo: false
 ---
 
-El R Consortium abandona Meetup como plataforma y pasa a utilizar Open Community Groups (OCG). También hay cambios importantes en la financiación y en los requisitos para formar parte del programa.
+El R Consortium deja de financiar Meetup Pro a los grupos locales y traslada su programa de grupos de usuarios a Open Community Groups (OCG). Los grupos que lo prefieran podrán seguir en Meetup, pero pagando su propia suscripción. También hay cambios importantes en la financiación y en los requisitos para formar parte del programa.
 
 ## Fechas importantes
 
